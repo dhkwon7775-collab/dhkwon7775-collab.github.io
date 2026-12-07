@@ -35,7 +35,9 @@
 
   function restore() {
     const p = new URLSearchParams(location.search);
-    if (![...p.keys()].length) return;
+    // 이 페이지의 입력칸·선택 버튼에 해당하는 값이 하나도 없으면(광고 추적 문구 등) 아무것도 하지 않아요
+    const known = (k) => k.startsWith("_") || !!document.getElementById(k);
+    if (![...p.keys()].some(known)) return;
     // 1) +/- 숫자
     for (const el of main.querySelectorAll(".stepper output[id]")) {
       if (p.has(el.id)) el.value = p.get(el.id);
