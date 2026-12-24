@@ -111,7 +111,7 @@
     ],
     "/overtime/": () => [
       ["/hourly/", "⏰", "알바 월급·주휴수당", "같은 시급으로 한 달 월급 계산", { wage: money("wage") }],
-      ["/time/", "⏱️", "근무시간 계산", "출퇴근 시간으로 일한 시간 합계", null],
+      ["/time/", "⏱️", "근무시간 계산", "출퇴근 시간으로 일한 시간과 일당", { wage: money("wage") }],
     ],
     "/prepayment/": () => [
       ["/loan/", "🏦", "대출 이자", "상환 방식별 월 상환금과 총이자", null],
@@ -162,6 +162,10 @@
       ["/salary/", "💰", "연봉 실수령액", "지금 월급에서 국민연금 보험료는 얼마", { salary: money("income") * 12 }],
       ["/severance/", "🧾", "퇴직금", "퇴직할 때 받을 돈도 계산", { wage: money("income") }],
     ],
+    "/median-income/": () => [
+      ["/unemployment/", "📋", "실업급여", "퇴사하면 받을 하루 금액과 기간", null],
+      ["/salary/", "💰", "연봉 실수령액", "한 달 소득으로 실수령액 계산", { salary: money("income") * 12 }],
+    ],
     "/bmi/": () => [
       ["/unit/", "📏", "단위 변환", "파운드↔kg, 피트·인치↔cm", null],
       ["/age/", "🎂", "나이 계산", "생년월일로 만 나이", null],
@@ -182,7 +186,8 @@
       const r = typeof window.calc === "object" && window.calc.workMinutes ? window.calc.workMinutes(val("from"), val("to"), dec("rest")) : null;
       const h = r && isFinite(r.work) ? Math.round(r.work / 6) / 10 : 0;
       return [
-        ["/hourly/", "⏰", "알바 월급·주휴수당", h ? `하루 ${h}시간 일하면 월급은?` : "시급으로 월급 계산", h ? { hours: h } : null],
+        ["/hourly/", "⏰", "알바 월급·주휴수당", h ? `하루 ${h}시간 일하면 월급은?` : "시급으로 월급 계산", h ? { hours: h, wage: money("wage") } : { wage: money("wage") }],
+        ["/overtime/", "🌙", "야간·연장수당", "8시간 넘게, 밤에, 휴일에 일했다면", { wage: money("wage") }],
         ["/leave/", "🌴", "연차", "입사일로 연차 개수", null],
       ];
     },
@@ -214,7 +219,7 @@
   const box = document.createElement("section");
   box.className = "card next-calc";
   box.innerHTML = '<h2>이어서 계산해 보세요</h2><div class="next-list"></div>';
-  result.insertAdjacentElement("afterend", box);
+  (document.getElementById("payCard") || result).insertAdjacentElement("afterend", box);   // 시간 계산기는 급여 칸 다음에
   const list = box.querySelector(".next-list");
 
   function update() {

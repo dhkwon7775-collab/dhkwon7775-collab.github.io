@@ -22,8 +22,8 @@
 <meta property="og:site_name" content="생활 계산기 모음">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<title>시간 계산기 | 근무시간·시간 차이·시간 더하기·분 단위 변환</title>
-<meta name="description" content="시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 소수 시간(예: 7.5시간)도 같이 보여 줘요.">
+<title>시간 계산기 | 근무시간·시간 차이·시간 더하기·분 단위 변환·일당 계산</title>
+<meta name="description" content="시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 시급을 넣으면 일당과 주휴수당을 더한 주급까지 보여 줘요.">
 <meta property="og:title" content="시간 계산기 (근무시간·시간 합계·분 변환)">
 <meta property="og:description" content="출퇴근 시각으로 근무시간, 일주일 근무시간 합계, 분↔시간 변환을 계산해요.">
 <meta property="og:type" content="website">
@@ -85,11 +85,11 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261224c">
+<link rel="stylesheet" href="/assets/site.css?v=20261224d">
 <!-- schema:start -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "시간 계산기", "url": "https://dohyun.co.kr/time/", "description": "시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 소수 시간(예: 7.5시간)도 같이 보여 줘요.", "inLanguage": "ko", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "시간 계산기", "url": "https://dohyun.co.kr/time/", "description": "시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 시급을 넣으면 일당과 주휴수당을 더한 주급까지 보여 줘요.", "inLanguage": "ko", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "시간 계산기", "item": "https://dohyun.co.kr/time/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "근무시간은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴근 시각 − 출근 시각 − 휴게시간이에요. 9시에 출근해 18시에 퇴근하고 1시간 쉬면 8시간이에요. 22시에 출근해 다음 날 6시에 퇴근하는 밤샘 근무도 자동으로 8시간으로 계산해요."}}, {"@type": "Question", "name": "7시간 30분은 소수로 몇 시간인가요?", "acceptedAnswer": {"@type": "Answer", "text": "분을 60으로 나눠요. 30분 ÷ 60 = 0.5라서 7.5시간이에요. 시급 × 7.5로 하루 급여를 계산할 수 있어요."}}, {"@type": "Question", "name": "일주일 근무시간 합계는 어떻게 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "'시간 더하기' 탭에서 요일별로 시간과 분을 넣으면 합계와 소수 시간이 나와요. 주 15시간 이상이면 주휴수당 대상이에요."}}, {"@type": "Question", "name": "1.2시간은 몇 분인가요?", "acceptedAnswer": {"@type": "Answer", "text": "0.2 × 60 = 12분이라서 1시간 12분이에요. '분·시간 변환' 탭에서 시간 단위로 1.2를 넣어 보세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "근무시간은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴근 시각 − 출근 시각 − 휴게시간이에요. 9시에 출근해 18시에 퇴근하고 1시간 쉬면 8시간이에요. 22시에 출근해 다음 날 6시에 퇴근하는 밤샘 근무도 자동으로 8시간으로 계산해요."}}, {"@type": "Question", "name": "7시간 30분은 소수로 몇 시간인가요?", "acceptedAnswer": {"@type": "Answer", "text": "분을 60으로 나눠요. 30분 ÷ 60 = 0.5라서 7.5시간이에요. 시급 × 7.5로 하루 급여를 계산할 수 있어요."}}, {"@type": "Question", "name": "일주일 근무시간 합계는 어떻게 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "'시간 더하기' 탭에서 요일별로 시간과 분을 넣으면 합계와 소수 시간이 나와요. 주 15시간 이상이면 주휴수당 대상이에요."}}, {"@type": "Question", "name": "시급으로 일당은 어떻게 계산해요?", "acceptedAnswer": {"@type": "Answer", "text": "휴게시간을 뺀 근무시간(소수) × 시급이에요. 9시부터 18시까지 일하고 1시간 쉬면 8시간이라, 시급 10,700원이면 85,600원이에요. 위 계산기에 시급을 넣으면 바로 나와요. 세금과 4대보험을 떼기 전 금액이에요."}}, {"@type": "Question", "name": "주휴수당까지 더한 주급은 얼마예요?", "acceptedAnswer": {"@type": "Answer", "text": "'시간 더하기' 탭에 요일별 시간을 넣고 시급을 적으면 주휴수당을 더한 주급이 나와요. 일주일에 15시간 이상 일하기로 하고 약속한 날에 모두 출근하면 받을 수 있어요."}}, {"@type": "Question", "name": "1.2시간은 몇 분인가요?", "acceptedAnswer": {"@type": "Answer", "text": "0.2 × 60 = 12분이라서 1시간 12분이에요. '분·시간 변환' 탭에서 시간 단위로 1.2를 넣어 보세요."}}]}</script>
 <!-- schema:end -->
 </head>
 <body>
@@ -103,9 +103,10 @@
 <main>
   <a class="crumb" href="../">← 생활 계산기 모음</a>
   <h1>시간 계산기</h1>
-  <p class="lead">몇 시부터 몇 시까지 몇 시간인지, 여러 시간을 더하면 모두 몇 시간인지 계산해요.</p>
+  <p class="lead">몇 시부터 몇 시까지 몇 시간인지, 여러 시간을 더하면 모두 몇 시간인지, 그 시간의 급여는 얼마인지 계산해요.</p>
   <p class="verified">자정을 넘는 근무도 계산 · 1시간 = 60분, 소수 시간은 분 ÷ 60</p>
 
+  <script src="/assets/rates.js?v=20261224d"></script>
   <div class="tabs" role="tablist" aria-label="계산 종류" style="--n:3">
     <button type="button" role="tab" data-tab="diff" aria-selected="true">시간 차이<br>(근무시간)</button>
     <button type="button" role="tab" data-tab="sum" aria-selected="false">시간<br>더하기</button>
@@ -155,6 +156,19 @@
     <table><tbody id="rows"></tbody></table>
   </section>
 
+  <section class="card" id="payCard" aria-live="polite">
+    <h2 class="sec">이 시간만큼 일하면 급여는?</h2>
+    <div class="field">
+      <label for="wage">시급</label>
+      <div class="input-wrap"><input id="wage" type="text" inputmode="numeric" value="" autocomplete="off"><span class="unit">원</span></div>
+      <div class="quick" id="wageQuick"></div>
+    </div>
+    <p class="result-head" id="payHead"></p>
+    <p class="big" id="payBig" style="font-size:30px">-</p>
+    <table><tbody id="payRows"></tbody></table>
+    <p class="hint" id="payNote" style="margin-top:10px"></p>
+  </section>
+
   <!-- explain:start -->
   <section class="card explain" id="how">
     <h2>시간 계산은 이렇게 해요</h2>
@@ -165,8 +179,12 @@
 <p>분 ÷ 60이에요. 시급을 곱할 때는 소수 시간으로 바꿔야 정확해요. 흔히 하는 실수는 7시간 30분을 <b>7.3시간</b>으로 쓰는 거예요. 정답은 <b>7.5시간</b>이에요.</p>
 <div class="tbl"><table><thead><tr><th>분</th><th>소수 시간</th><th>분</th><th>소수 시간</th></tr></thead><tbody><tr><td>6분</td><td>0.1시간</td><td>36분</td><td>0.6시간</td></tr><tr><td>10분</td><td>약 0.17시간</td><td>40분</td><td>약 0.67시간</td></tr><tr><td>12분</td><td>0.2시간</td><td>45분</td><td>0.75시간</td></tr><tr><td>15분</td><td>0.25시간</td><td>48분</td><td>0.8시간</td></tr><tr><td>20분</td><td>약 0.33시간</td><td>50분</td><td>약 0.83시간</td></tr><tr><td>30분</td><td>0.5시간</td><td>54분</td><td>0.9시간</td></tr></tbody></table></div>
 <p>예: 2026년 최저시급 10,320원으로 7시간 30분 일하면 10,320 × 7.5 = <b>77,400원</b>이에요. 7.3시간으로 잘못 계산하면 75,336원이라 2,064원을 덜 받아요.</p>
+<h3>근무시간으로 일당·주급 계산하기</h3>
+<p>휴게시간을 뺀 시간에 시급을 곱하면 일당이에요. 일주일에 15시간 이상 일하면 주휴수당이 붙어요. 2027년 최저시급 10,700원으로 계산하면 이래요.</p>
+<div class="tbl"><table><thead><tr><th>하루 근무 (휴게 제외)</th><th>일당</th><th>주 5일 급여</th><th>주휴수당 더한 주급</th></tr></thead><tbody><tr><td>4시간</td><td>42,800원</td><td>214,000원</td><td>256,800원</td></tr><tr><td>6시간 30분</td><td>69,550원</td><td>347,750원</td><td>417,300원</td></tr><tr><td>8시간</td><td>85,600원</td><td>428,000원</td><td>513,600원</td></tr></tbody></table></div>
+<p>주휴시간은 일주일 근무시간 ÷ 40 × 8시간이고, 40시간을 넘게 일해도 8시간까지만 줘요. 세금과 4대보험을 떼기 전 금액이에요. 한 달 월급은 <a href="/hourly/">시급 계산기</a>에서 볼 수 있어요.</p>
 <h3>일주일·한 달 근무시간 합계</h3>
-<p>날마다 일한 시간을 '시간 합계' 탭에 차례로 넣으면 주간 합계가 나와요. 예를 들어 월~금 6시간 30분씩이면 32시간 30분(32.5시간)이에요. 주 15시간이 넘으므로 주휴수당 대상이고, 주휴시간은 32.5 ÷ 40 × 8 = 6.5시간이에요.</p>
+<p>날마다 일한 시간을 '시간 더하기' 탭에 차례로 넣으면 주간 합계가 나와요. 예를 들어 월~금 6시간 30분씩이면 32시간 30분(32.5시간)이에요. 주 15시간이 넘으므로 주휴수당 대상이고, 주휴시간은 32.5 ÷ 40 × 8 = 6.5시간이에요.</p>
 <h3>법에서 정한 쉬는 시간</h3>
 <div class="tbl"><table><thead><tr><th>하루 근무</th><th>최소 휴게시간</th><th>예시</th></tr></thead><tbody><tr><td>4시간</td><td>30분 이상</td><td>10:00~14:30 (실근무 4시간)</td></tr><tr><td>8시간</td><td>1시간 이상</td><td>09:00~18:00 (실근무 8시간)</td></tr></tbody></table></div>
 <h3>알아 둘 점</h3>
@@ -201,6 +219,14 @@
       <p>'시간 더하기' 탭에서 요일별로 시간과 분을 넣으면 합계와 소수 시간이 나와요. 주 15시간 이상이면 주휴수당 대상이에요.</p>
     </details>
     <details>
+      <summary>시급으로 일당은 어떻게 계산해요?</summary>
+      <p>휴게시간을 뺀 근무시간(소수) × 시급이에요. 9시부터 18시까지 일하고 1시간 쉬면 8시간이라, 시급 10,700원이면 85,600원이에요. 위 계산기에 시급을 넣으면 바로 나와요. 세금과 4대보험을 떼기 전 금액이에요.</p>
+    </details>
+    <details>
+      <summary>주휴수당까지 더한 주급은 얼마예요?</summary>
+      <p>'시간 더하기' 탭에 요일별 시간을 넣고 시급을 적으면 주휴수당을 더한 주급이 나와요. 일주일에 15시간 이상 일하기로 하고 약속한 날에 모두 출근하면 받을 수 있어요.</p>
+    </details>
+    <details>
       <summary>1.2시간은 몇 분인가요?</summary>
       <p>0.2 × 60 = 12분이라서 1시간 12분이에요. '분·시간 변환' 탭에서 시간 단위로 1.2를 넣어 보세요.</p>
     </details>
@@ -220,6 +246,7 @@
       <a href="/severance/"><span class="ico" aria-hidden="true">🧾</span>퇴직금</a>
       <a href="/unemployment/"><span class="ico" aria-hidden="true">📋</span>실업급여</a>
       <a href="/pension/"><span class="ico" aria-hidden="true">👵</span>국민연금 수령액</a>
+      <a href="/median-income/"><span class="ico" aria-hidden="true">🏘️</span>중위소득</a>
       <a href="/savings/"><span class="ico" aria-hidden="true">🐷</span>예금·적금 이자</a>
       <a href="/loan/"><span class="ico" aria-hidden="true">🏦</span>대출 이자</a>
       <a href="/prepayment/"><span class="ico" aria-hidden="true">🔁</span>중도상환수수료</a>
@@ -276,16 +303,55 @@ function workMinutes(from, to, rest) {
   if (d < 0) d += 1440;          // 자정을 넘으면 다음 날로
   return { total: d, work: Math.max(0, d - (rest || 0)), overnight };
 }
-window.calc = { workMinutes };
+// 밤 10시~아침 6시에 걸친 시간(분). 휴게시간은 빼지 않은 값이라 안내 문구를 띄울 때만 써요.
+function nightMinutes(from, to) {
+  const s = toMin(from); let e = toMin(to); if (e < s) e += 1440;
+  return [[0, 360], [1320, 1800]].reduce((t, [a, b]) => t + Math.max(0, Math.min(e, b) - Math.max(s, a)), 0);
+}
+// 일주일 급여: 일한 시간 × 시급 + 주휴수당 (주 15시간 이상, 40시간까지 비례해 최대 8시간분)
+function weekPay(min, wage) {
+  const rest = min >= 900 ? Math.min(min, 2400) / 2400 * 8 : 0;
+  return { base: Math.round(min / 60 * wage), restHours: rest, rest: Math.round(rest * wage) };
+}
+window.calc = { workMinutes, weekPay, nightMinutes };
+const won = (n) => Math.round(n).toLocaleString("ko-KR") + "원";
+const WAGES = Object.values(KR.years).map((y) => [y.year, y.minWage]);
+$("wageQuick").innerHTML = WAGES.map(([y, w]) => `<button type="button" data-wage="${w}">${y} 최저시급</button>`).join("") + '<button type="button" data-wage="11000">11,000원</button><button type="button" data-wage="12000">12,000원</button>';
+$("wage").value = KR.R.minWage.toLocaleString("ko-KR");
+$("wage").addEventListener("input", (e) => { const n = Math.floor(num(e.target.value)); e.target.value = isFinite(n) && n ? n.toLocaleString("ko-KR") : ""; });
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-wage]"); if (b) { $("wage").value = Number(b.dataset.wage).toLocaleString("ko-KR"); render(); } });
+const OT_LINK = '직원 5명 이상인 곳이면 50%를 더 받아요. <a href="/overtime/">야간·연장수당 계산기</a>에서 더해 보세요.';
+function payDiff(r) {
+  const wage = Math.floor(num($("wage").value) || 0), day = r.work / 60 * wage, w = weekPay(r.work * 5, wage);
+  $("payHead").textContent = "하루 급여 (세금 떼기 전)";
+  $("payBig").textContent = wage ? won(day) : "-";
+  $("payRows").innerHTML = wage ? `<tr><td>${show(r.work / 60, 2)}시간 × ${won(wage)}</td><td>${won(day)}</td></tr>
+    <tr><td>주 5일 일하면</td><td>${won(w.base)}</td></tr>
+    <tr><td>주휴수당 (${show(w.restHours, 2)}시간분)</td><td>${w.rest ? "+ " + won(w.rest) : "대상 아님"}</td></tr>
+    <tr class="total"><td>일주일 급여</td><td>${won(w.base + w.rest)}</td></tr>` : "";
+  const night = nightMinutes($("from").value, $("to").value), over = r.work > 480;
+  $("payNote").innerHTML = night || over ? `${[over && "8시간을 넘긴 시간", night && "밤 10시~아침 6시에 일한 시간"].filter(Boolean).join("과 ")}은 추가 수당을 넣지 않은 금액이에요. ${OT_LINK}` : "주휴수당은 주 15시간 이상 일하기로 하고, 약속한 날에 모두 출근했을 때 받아요.";
+}
+function paySum(total) {
+  const wage = Math.floor(num($("wage").value) || 0), w = weekPay(total, wage);
+  $("payHead").textContent = "일주일 급여 (세금 떼기 전)";
+  $("payBig").textContent = wage && total ? won(w.base + w.rest) : "-";
+  $("payRows").innerHTML = wage && total ? `<tr><td>${show(total / 60, 2)}시간 × ${won(wage)}</td><td>${won(w.base)}</td></tr>
+    <tr><td>주휴수당 (${show(w.restHours, 2)}시간분)</td><td>${w.rest ? "+ " + won(w.rest) : "주 15시간 미만이라 없어요"}</td></tr>
+    <tr class="total"><td>합계</td><td>${won(w.base + w.rest)}</td></tr>` : "";
+  $("payNote").innerHTML = total > 2400 ? `40시간을 넘긴 시간은 추가 수당을 넣지 않은 금액이에요. ${OT_LINK}` : "주휴수당은 약속한 날에 모두 출근했을 때 받아요. 계약한 시간보다 더 일한 시간은 주휴수당 계산에서 빠질 수 있어요.";
+}
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-rest]");
   if (b) { $("rest").value = b.dataset.rest; render(); }
 });
 function render() {
   const rows = [];
+  $("payCard").hidden = tab === "conv";
   if (tab === "diff") {
     const r = workMinutes($("from").value, $("to").value, num($("rest").value) || 0);
-    if (!isFinite(r.total)) { $("big").textContent = "-"; $("subLine").textContent = "시각을 넣어 주세요."; $("rows").innerHTML = ""; return; }
+    if (!isFinite(r.total)) { $("big").textContent = "-"; $("subLine").textContent = "시각을 넣어 주세요."; $("rows").innerHTML = ""; $("payCard").hidden = true; return; }
+    payDiff(r);
     $("head").textContent = "실제 근무시간";
     $("big").textContent = hm(r.work);
     $("subLine").textContent = `${$("from").value} → ${$("to").value}${r.overnight ? " (다음 날)" : ""}, 휴게 ${num($("rest").value) || 0}분 제외`;
@@ -298,6 +364,7 @@ function render() {
       const m = (num($("h" + i).value) || 0) * 60 + (num($("m" + i).value) || 0);
       total += m; if (m > 0) cnt++;
     }
+    paySum(total);
     $("head").textContent = "모두 더하면";
     $("big").textContent = hm(total);
     $("subLine").textContent = `${show(total / 60, 2)}시간 · ${cnt}일 근무`;
@@ -323,7 +390,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261224c" defer></script>
-<script src="/assets/next.js?v=20261224c" defer></script>
+<script src="/assets/share.js?v=20261224d" defer></script>
+<script src="/assets/next.js?v=20261224d" defer></script>
 </body>
 </html>

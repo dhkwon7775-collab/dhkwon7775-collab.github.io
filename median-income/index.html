@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google Analytics (방문자 통계) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KPKJ0SGGB8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (!location.hostname.endsWith('dohyun.co.kr')) window['ga-disable-G-KPKJ0SGGB8'] = true;
+  gtag('config', 'G-KPKJ0SGGB8');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f4ef">
+<meta property="og:image" content="https://dohyun.co.kr/assets/og/median-income.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="생활 계산기 모음">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<title>2027 중위소득 계산기 | 기준 중위소득 60%·100%·150% 표 (1인~8인 가구)</title>
+<meta name="description" content="2027 기준 중위소득 계산기: 가구원 수와 월소득을 넣으면 우리 집이 중위소득 몇 %인지 바로 알려 줘요. 1인 가구 2,736,042원, 4인 가구 6,929,885원. 32%·50%·60%·100%·150%·200% 금액표와 생계·의료·주거·교육급여 기준까지.">
+<meta property="og:title" content="2027 중위소득 계산기">
+<meta property="og:description" content="가구원 수와 월소득으로 우리 집이 기준 중위소득 몇 %인지 계산해요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dohyun.co.kr/median-income/">
+<link rel="canonical" href="https://dohyun.co.kr/median-income/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3091749426201866"
+     crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Pretendard", -apple-system, "Malgun Gothic", sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  main { max-width: 560px; margin: 0 auto; padding: 32px 16px 64px; }
+  .crumb { font-size: 14px; color: var(--sub); text-decoration: none; }
+  h1 { font-size: 26px; margin: 8px 0 4px; }
+  .lead { color: var(--sub); margin: 0 0 24px; font-size: 15px; }
+  .card { background: var(--card); border-radius: 20px; padding: 24px 20px; margin-bottom: 16px; }
+  label, .label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+  .field { margin-bottom: 18px; }
+  .field:last-child { margin-bottom: 0; }
+  .input-wrap { position: relative; }
+  input[type="text"], input[type="date"], input[type="time"], select { width: 100%; font: inherit; font-size: 20px; font-weight: 700; padding: 11px 44px 11px 14px; border: 2px solid var(--line); border-radius: 12px; background: transparent; color: var(--text); outline: none; font-variant-numeric: tabular-nums; }
+  input[type="date"], input[type="time"] { padding-right: 14px; font-size: 18px; }
+  select { font-size: 16px; padding-right: 14px; cursor: pointer; }
+  input:focus, select:focus { border-color: var(--accent); }
+  .unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--sub); font-weight: 600; }
+  .hint { font-size: 13px; color: var(--sub); margin-top: 6px; }
+  .quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .quick button { font: inherit; font-size: 13px; cursor: pointer; border: 0; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .row2 > * { min-width: 0; }
+  input { min-width: 0; }
+  @media (max-width: 440px) { .row2.stack { grid-template-columns: 1fr; gap: 0; } }
+  .check { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+  .check small { display: block; font-weight: 400; font-size: 13px; color: var(--sub); }
+  .tabs { display: grid; grid-template-columns: repeat(var(--n, 2), 1fr); background: var(--seg); border-radius: 14px; padding: 4px; gap: 4px; margin-bottom: 16px; }
+  .tabs button { font: inherit; font-size: 14px; font-weight: 700; border: 0; border-radius: 10px; padding: 11px 2px; background: transparent; color: var(--sub); cursor: pointer; line-height: 1.3; }
+  .tabs button[aria-selected="true"] { background: var(--card); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .seg { display: grid; grid-template-columns: repeat(2, 1fr); background: var(--seg); border-radius: 12px; padding: 4px; gap: 4px; }
+  .seg button { font: inherit; font-size: 14px; font-weight: 600; border: 0; border-radius: 9px; padding: 10px 4px; background: transparent; color: var(--sub); cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--card); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .result-head { font-size: 14px; color: var(--sub); margin: 0; }
+  .big { font-size: 38px; font-weight: 800; margin: 2px 0 4px; word-break: break-all; }
+  .sub-line { color: var(--sub); font-size: 14px; margin: 0 0 16px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 18px; }
+  .stat { background: var(--seg); border-radius: 12px; padding: 12px 10px; }
+  .stat b { display: block; font-size: 17px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--sub); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 8px 4px; border-top: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+  th { color: var(--sub); font-weight: 600; font-size: 12.5px; border-top: 0; }
+  th:first-child, td:first-child { text-align: left; }
+  tr.total td { font-weight: 700; border-top: 1.5px solid var(--line); }
+  h2.sec { font-size: 19px; margin: 0 0 12px; }
+  .faq details { border-top: 1px solid var(--line); padding: 12px 0; }
+  .faq details:first-of-type { border-top: 0; }
+  .faq details p { color: var(--sub); font-size: 14px; margin: 8px 0 0; }
+  footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
+</style>
+<link rel="stylesheet" href="/assets/site.css?v=20261224d">
+<!-- schema:start -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "중위소득 계산기", "url": "https://dohyun.co.kr/median-income/", "description": "2027 기준 중위소득 계산기: 가구원 수와 월소득을 넣으면 우리 집이 중위소득 몇 %인지 바로 알려 줘요. 1인 가구 2,736,042원, 4인 가구 6,929,885원. 32%·50%·60%·100%·150%·200% 금액표와 생계·의료·주거·교육급여 기준까지.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "중위소득 계산기", "item": "https://dohyun.co.kr/median-income/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 기준 중위소득은 얼마예요?", "acceptedAnswer": {"@type": "Answer", "text": "한 달에 1인 가구 2,736,042원, 2인 가구 4,480,645원, 3인 가구 5,718,091원, 4인 가구 6,929,885원이에요. 2026년보다 6.70% 올랐고 2027년 1월 1일부터 적용돼요."}}, {"@type": "Question", "name": "세전 소득인가요, 세후 소득인가요?", "acceptedAnswer": {"@type": "Answer", "text": "보통 세금과 4대보험을 떼기 전(세전) 소득을 봐요. 다만 사업마다 비과세 소득을 넣는지, 최근 몇 달 평균을 보는지가 달라서 공고문의 '소득 기준'을 확인하세요."}}, {"@type": "Question", "name": "소득인정액은 월급과 뭐가 달라요?", "acceptedAnswer": {"@type": "Answer", "text": "소득인정액은 소득에서 가구 특성에 따른 지출과 근로소득공제를 뺀 금액에, 집·예금·자동차 같은 재산을 소득으로 바꾼 금액을 더한 값이에요. 그래서 월급이 적어도 재산이 많으면 기준을 넘을 수 있고, 반대로 월급이 기준보다 조금 많아도 대상이 될 수 있어요. 복지로(bokjiro.go.kr) 모의계산에서 확인할 수 있어요."}}, {"@type": "Question", "name": "가구원 수는 어떻게 세나요?", "acceptedAnswer": {"@type": "Answer", "text": "보통 주민등록표에 함께 올라 있고 생계를 같이하는 가족을 세요. 따로 사는 배우자나 학생 자녀를 넣는 사업도 있어서 공고문을 확인해야 해요."}}, {"@type": "Question", "name": "8인 이상 가구는 어떻게 계산해요?", "acceptedAnswer": {"@type": "Answer", "text": "7인 가구 금액에 7인과 6인 가구의 차이를 한 명마다 더해요. 2027년은 10,152,665원 + 1,023,464원 = 8인 가구 11,176,129원이에요."}}]}</script>
+<!-- schema:end -->
+</head>
+<body>
+<header class="site-head">
+  <div class="in">
+    <a class="logo" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2563eb"/><rect x="14" y="14" width="36" height="10" rx="2.5" fill="#fff"/><g fill="#fff"><rect x="14" y="29" width="10" height="9" rx="2.2"/><rect x="27" y="29" width="10" height="9" rx="2.2"/><rect x="40" y="29" width="10" height="9" rx="2.2"/><rect x="14" y="41" width="10" height="9" rx="2.2"/><rect x="27" y="41" width="10" height="9" rx="2.2"/><rect x="40" y="41" width="10" height="9" rx="2.2"/></g></svg>생활 계산기</a>
+    <nav><a href="/#tools">계산기</a><a href="/guide/">가이드</a></nav>
+    <span class="lang"><a href="/median-income/" aria-current="true">한국어</a><a href="/en/" hreflang="en" lang="en">EN</a></span>
+  </div>
+</header>
+<main>
+  <a class="crumb" href="../">← 생활 계산기 모음</a>
+  <h1>중위소득 계산기</h1>
+  <p class="lead">가구원 수와 소득을 넣으면 우리 집이 기준 중위소득 몇 %인지 알려 줘요. 복지·지원금 자격을 어림할 때 쓰세요.</p>
+  <p class="verified">보건복지부 2026·2027년 기준 중위소득 · 2027년 1인 2,736,042원, 4인 6,929,885원 (2026년보다 6.70% 인상)</p>
+
+  <script src="/assets/rates.js?v=20261224d"></script>
+  <section class="card">
+    <div class="row2">
+      <div class="field"><label for="size">가구원 수</label><select id="size"><option value="1" selected>1인 가구</option><option value="2">2인 가구</option><option value="3">3인 가구</option><option value="4">4인 가구</option><option value="5">5인 가구</option><option value="6">6인 가구</option><option value="7">7인 가구</option><option value="8">8인 가구</option></select></div>
+      <div class="field"><label for="year">어느 해 기준</label><select id="year"><option value="2027" selected>2027년</option><option value="2026">2026년</option></select></div>
+    </div>
+    <div class="field">
+      <label for="income">우리 집 한 달 소득 (세전, 모두 더해서)</label>
+      <div class="input-wrap"><input id="income" type="text" inputmode="numeric" value="2,000,000" autocomplete="off"><span class="unit">원</span></div>
+      <div class="hint" id="incomeKo"></div>
+      <div class="quick"><button type="button" data-inc="1000000">100만</button><button type="button" data-inc="2000000">200만</button><button type="button" data-inc="3000000">300만</button><button type="button" data-inc="5000000">500만</button><button type="button" data-inc="7000000">700만</button></div>
+      <div class="hint">세금과 4대보험을 떼기 전 금액이에요. 2027년에 신청하는 사업은 보통 2027년 기준을 써요.</div>
+    </div>
+  </section>
+
+  <section class="card" aria-live="polite">
+    <p class="result-head" id="head"></p>
+    <p class="big" id="big">-</p>
+    <p class="sub-line" id="subLine"></p>
+    <div class="stats">
+      <div class="stat"><span>중위소득 50%</span><b id="s50">-</b></div>
+      <div class="stat"><span>중위소득 100%</span><b id="s100">-</b></div>
+      <div class="stat"><span>중위소득 150%</span><b id="s150">-</b></div>
+    </div>
+    <table><thead><tr><th>기준</th><th>월 금액</th><th>우리 집</th></tr></thead><tbody id="rows"></tbody></table>
+    <p class="hint" style="margin-top:10px">월소득만으로 비교한 어림이에요. 실제 심사는 재산까지 더한 <b>소득인정액</b>이나 건강보험료로 하는 사업이 많아서 결과가 달라질 수 있어요.</p>
+  </section>
+
+  <!-- explain:start -->
+  <section class="card explain" id="how">
+    <h2>기준 중위소득은 이렇게 써요</h2>
+<h3>기준 중위소득이 뭐예요?</h3>
+<p>전국 가구를 소득 순서로 줄 세웠을 때 <b>한가운데 있는 가구의 소득</b>을 바탕으로 정부가 해마다 정하는 금액이에요. 보건복지부가 7월 말쯤 다음 해 금액을 정하고, 15개 부처의 80개 복지 사업이 이 금액의 몇 %인지로 대상을 골라요.</p>
+<p><b>계산 방법:</b> 우리 집 월소득 ÷ 가구원 수에 맞는 기준 중위소득 × 100</p>
+<p>예: 1인 가구가 한 달에 200만 원을 벌면 2,000,000 ÷ 2,736,042 × 100 = <b>약 73%</b>예요. 같은 200만 원이라도 3인 가구라면 5,718,091원으로 나눠 약 35%가 돼요.</p>
+<h3>2026년·2027년 기준 중위소득 (100%, 월)</h3>
+<div class="tbl"><table><thead><tr><th>가구</th><th>2026년</th><th>2027년</th><th>차이</th></tr></thead><tbody><tr><td>1인</td><td>2,564,238원</td><td>2,736,042원</td><td>+171,804원</td></tr><tr><td>2인</td><td>4,199,292원</td><td>4,480,645원</td><td>+281,353원</td></tr><tr><td>3인</td><td>5,359,036원</td><td>5,718,091원</td><td>+359,055원</td></tr><tr><td>4인</td><td>6,494,738원</td><td>6,929,885원</td><td>+435,147원</td></tr><tr><td>5인</td><td>7,556,719원</td><td>8,063,019원</td><td>+506,300원</td></tr><tr><td>6인</td><td>8,555,952원</td><td>9,129,201원</td><td>+573,249원</td></tr><tr><td>7인</td><td>9,515,150원</td><td>10,152,665원</td><td>+637,515원</td></tr><tr><td>8인</td><td>10,474,348원</td><td>11,176,129원</td><td>+701,781원</td></tr></tbody></table></div>
+<h3>2027년 기초생활보장 급여 기준</h3>
+<div class="tbl"><table><thead><tr><th>가구</th><th>생계 32%</th><th>의료 40%</th><th>주거 48%</th><th>교육 50%</th></tr></thead><tbody><tr><td>1인</td><td>875,533원</td><td>1,094,417원</td><td>1,313,300원</td><td>1,368,021원</td></tr><tr><td>2인</td><td>1,433,806원</td><td>1,792,258원</td><td>2,150,710원</td><td>2,240,323원</td></tr><tr><td>3인</td><td>1,829,789원</td><td>2,287,236원</td><td>2,744,684원</td><td>2,859,046원</td></tr><tr><td>4인</td><td>2,217,563원</td><td>2,771,954원</td><td>3,326,345원</td><td>3,464,943원</td></tr><tr><td>5인</td><td>2,580,166원</td><td>3,225,208원</td><td>3,870,249원</td><td>4,031,510원</td></tr><tr><td>6인</td><td>2,921,344원</td><td>3,651,680원</td><td>4,382,016원</td><td>4,564,601원</td></tr><tr><td>7인</td><td>3,248,853원</td><td>4,061,066원</td><td>4,873,279원</td><td>5,076,333원</td></tr></tbody></table></div>
+<p>생계급여는 기준 금액에서 소득인정액을 뺀 만큼 받아요. 예를 들어 1인 가구의 소득인정액이 30만 원이면 875,533 − 300,000 = <b>575,533원</b>이에요.</p>
+<h3>2027년 60%·75%·120%·150% 금액</h3>
+<div class="tbl"><table><thead><tr><th>가구</th><th>60%</th><th>75%</th><th>120%</th><th>150%</th></tr></thead><tbody><tr><td>1인</td><td>1,641,625원</td><td>2,052,032원</td><td>3,283,250원</td><td>4,104,063원</td></tr><tr><td>2인</td><td>2,688,387원</td><td>3,360,484원</td><td>5,376,774원</td><td>6,720,968원</td></tr><tr><td>3인</td><td>3,430,855원</td><td>4,288,568원</td><td>6,861,709원</td><td>8,577,137원</td></tr><tr><td>4인</td><td>4,157,931원</td><td>5,197,414원</td><td>8,315,862원</td><td>10,394,828원</td></tr><tr><td>5인</td><td>4,837,811원</td><td>6,047,264원</td><td>9,675,623원</td><td>12,094,529원</td></tr><tr><td>6인</td><td>5,477,521원</td><td>6,846,901원</td><td>10,955,041원</td><td>13,693,802원</td></tr><tr><td>7인</td><td>6,091,599원</td><td>7,614,499원</td><td>12,183,198원</td><td>15,228,998원</td></tr></tbody></table></div>
+<h3>몇 %를 쓰는 사업들 (2026년 기준 예시)</h3>
+<div class="tbl"><table><thead><tr><th>기준</th><th>대표 사업</th></tr></thead><tbody><tr><td>60% 이하</td><td>국민취업지원제도 1유형, 청년월세지원(청년 본인 가구)</td></tr><tr><td>75% 이하</td><td>긴급복지지원</td></tr><tr><td>100% 이하</td><td>청년월세지원(부모를 포함한 원래 가구)</td></tr><tr><td>120% 이하</td><td>국민취업지원제도 1유형 청년 특례</td></tr><tr><td>200% 이하</td><td>청년미래적금 일반형 (우대형은 150% 이하)</td></tr><tr><td>250% 이하</td><td>아이돌봄서비스 정부지원</td></tr></tbody></table></div>
+<p>비율과 나이·재산 조건은 해마다 바뀔 수 있어요. 신청하기 전에 꼭 그해 공고를 확인하세요.</p>
+<h3>알아 둘 점</h3>
+<ul>
+  <li><b>소득인정액 = 소득평가액 + 재산의 소득환산액</b>이에요. 기초생활보장처럼 재산까지 보는 사업은 월급만으로 판단할 수 없어요.</li>
+  <li>건강보험료로 소득을 확인하는 사업도 많아요. 이때는 사업 공고에 있는 건강보험료 기준표를 봐요.</li>
+  <li>내가 받을 수 있는 복지는 복지로(bokjiro.go.kr) 모의계산이나 보건복지상담센터(129)에서 확인할 수 있어요.</li>
+</ul>
+<p class="src">기준: 보건복지부 <a href="https://www.mohw.go.kr/menu.es?mid=a10708010900" target="_blank" rel="noopener">기준 중위소득</a>(제80차 중앙생활보장위원회, 2026. 7. 28.), 국민기초생활 보장법 제2조·제6조의2</p>
+  </section>
+  <!-- explain:end -->
+
+  <section class="card guide-links">
+    <h2>함께 읽으면 좋은 가이드</h2>
+    <div class="link-list">
+      <a href="/guide/changes-2027/">2027년 달라지는 것 총정리</a>
+      <a href="/guide/unemployment-benefit-2026/">실업급여 조건·금액·신청 방법</a>
+      <a href="/guide/insurance-rates-2026/">2026·2027년 4대보험 요율표</a>
+    </div>
+  </section>
+
+  <section class="card faq">
+    <h2 class="sec">자주 묻는 질문</h2>
+    <details>
+      <summary>2027년 기준 중위소득은 얼마예요?</summary>
+      <p>한 달에 1인 가구 2,736,042원, 2인 가구 4,480,645원, 3인 가구 5,718,091원, 4인 가구 6,929,885원이에요. 2026년보다 6.70% 올랐고 2027년 1월 1일부터 적용돼요.</p>
+    </details>
+    <details>
+      <summary>세전 소득인가요, 세후 소득인가요?</summary>
+      <p>보통 세금과 4대보험을 떼기 전(세전) 소득을 봐요. 다만 사업마다 비과세 소득을 넣는지, 최근 몇 달 평균을 보는지가 달라서 공고문의 '소득 기준'을 확인하세요.</p>
+    </details>
+    <details>
+      <summary>소득인정액은 월급과 뭐가 달라요?</summary>
+      <p>소득인정액은 소득에서 가구 특성에 따른 지출과 근로소득공제를 뺀 금액에, 집·예금·자동차 같은 재산을 소득으로 바꾼 금액을 더한 값이에요. 그래서 월급이 적어도 재산이 많으면 기준을 넘을 수 있고, 반대로 월급이 기준보다 조금 많아도 대상이 될 수 있어요. 복지로(bokjiro.go.kr) 모의계산에서 확인할 수 있어요.</p>
+    </details>
+    <details>
+      <summary>가구원 수는 어떻게 세나요?</summary>
+      <p>보통 주민등록표에 함께 올라 있고 생계를 같이하는 가족을 세요. 따로 사는 배우자나 학생 자녀를 넣는 사업도 있어서 공고문을 확인해야 해요.</p>
+    </details>
+    <details>
+      <summary>8인 이상 가구는 어떻게 계산해요?</summary>
+      <p>7인 가구 금액에 7인과 6인 가구의 차이를 한 명마다 더해요. 2027년은 10,152,665원 + 1,023,464원 = 8인 가구 11,176,129원이에요.</p>
+    </details>
+  </section>
+
+  <section class="card more-calcs">
+    <h2>다른 계산기</h2>
+    <nav class="calc-grid" aria-label="다른 계산기">
+      <a href="/salary/"><span class="ico" aria-hidden="true">💰</span>연봉 실수령액</a>
+      <a href="/raise/"><span class="ico" aria-hidden="true">📈</span>연봉 인상률</a>
+      <a href="/hourly/"><span class="ico" aria-hidden="true">⏰</span>알바 월급</a>
+      <a href="/overtime/"><span class="ico" aria-hidden="true">🌙</span>야간·연장수당</a>
+      <a href="/bonus/"><span class="ico" aria-hidden="true">🎁</span>성과급 세금</a>
+      <a href="/yearend/"><span class="ico" aria-hidden="true">💸</span>연말정산</a>
+      <a href="/leave/"><span class="ico" aria-hidden="true">🌴</span>연차</a>
+      <a href="/parental/"><span class="ico" aria-hidden="true">👶</span>육아휴직 급여</a>
+      <a href="/severance/"><span class="ico" aria-hidden="true">🧾</span>퇴직금</a>
+      <a href="/unemployment/"><span class="ico" aria-hidden="true">📋</span>실업급여</a>
+      <a href="/pension/"><span class="ico" aria-hidden="true">👵</span>국민연금 수령액</a>
+      <a href="/savings/"><span class="ico" aria-hidden="true">🐷</span>예금·적금 이자</a>
+      <a href="/loan/"><span class="ico" aria-hidden="true">🏦</span>대출 이자</a>
+      <a href="/prepayment/"><span class="ico" aria-hidden="true">🔁</span>중도상환수수료</a>
+      <a href="/dsr/"><span class="ico" aria-hidden="true">📈</span>DSR 대출 한도</a>
+      <a href="/acquisition-tax/"><span class="ico" aria-hidden="true">🏢</span>취득세</a>
+      <a href="/jongbu/"><span class="ico" aria-hidden="true">🏛️</span>종부세</a>
+      <a href="/subscription/"><span class="ico" aria-hidden="true">🏠</span>청약 가점</a>
+      <a href="/brokerage/"><span class="ico" aria-hidden="true">🤝</span>복비</a>
+      <a href="/rent/"><span class="ico" aria-hidden="true">🔑</span>전월세 전환</a>
+      <a href="/area/"><span class="ico" aria-hidden="true">📐</span>평수</a>
+      <a href="/age/"><span class="ico" aria-hidden="true">🎂</span>만 나이</a>
+      <a href="/tti/"><span class="ico" aria-hidden="true">🐑</span>띠·띠별 나이</a>
+      <a href="/dday/"><span class="ico" aria-hidden="true">📅</span>D-day·전역일</a>
+      <a href="/count/"><span class="ico" aria-hidden="true">📝</span>글자수 세기</a>
+      <a href="/percent/"><span class="ico" aria-hidden="true">📊</span>퍼센트</a>
+      <a href="/date/"><span class="ico" aria-hidden="true">🗓️</span>날짜 계산</a>
+      <a href="/time/"><span class="ico" aria-hidden="true">⏱️</span>시간 계산</a>
+      <a href="/vat/"><span class="ico" aria-hidden="true">🏷️</span>부가세</a>
+      <a href="/car-tax/"><span class="ico" aria-hidden="true">🚗</span>자동차세·연납</a>
+      <a href="/gpa/"><span class="ico" aria-hidden="true">🎓</span>학점 계산</a>
+      <a href="/bmi/"><span class="ico" aria-hidden="true">⚖️</span>BMI·적정 체중</a>
+      <a href="/unit/"><span class="ico" aria-hidden="true">📏</span>단위 변환</a>
+      <a href="/electricity/"><span class="ico" aria-hidden="true">💡</span>전기요금</a>
+    </nav>
+  </section>
+
+  <footer>계산 결과는 참고용이에요. 실제 자격은 사업별 공고와 주민센터·복지로(129)에서 확인하세요.<br><a href="/about/" style="color:inherit">사이트 소개</a> · <a href="/privacy/" style="color:inherit">개인정보처리방침</a> · <a href="mailto:kdh7775@kakao.com" style="color:inherit">문의</a></footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+// 숫자 입력: 쉼표·공백을 빼고 읽어요 (소수·음수 가능)
+const num = (s) => { const n = parseFloat(String(s).replace(/[^0-9.\-]/g, "")); return isFinite(n) ? n : NaN; };
+// 보기 좋게: 천 단위 쉼표, 소수는 최대 d자리
+const show = (n, d = 4) => isFinite(n) ? n.toLocaleString("ko-KR", { maximumFractionDigits: d }) : "-";
+let tab = document.querySelector('[data-tab][aria-selected="true"]')?.dataset.tab;
+function setTab(t) {
+  tab = t;
+  document.querySelectorAll("[data-tab]").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === t));
+  document.querySelectorAll("[data-panel]").forEach((p) => (p.hidden = p.dataset.panel !== t));
+  if (typeof onTab === "function") onTab(t);
+  render();
+}
+document.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
+
+const M = KR.R.medianIncome;
+const won = (n) => Math.round(n).toLocaleString("ko-KR") + "원";
+const man = (n) => Math.round(n / 1e4).toLocaleString("ko-KR") + "만";
+const korMoney = (n) => { const e = Math.floor(n / 1e8), m = Math.floor((n % 1e8) / 1e4); return !e && !m ? won(n) : ((e ? e + "억 " : "") + (m ? m.toLocaleString("ko-KR") + "만 " : "")).trim() + " 원"; };
+// [%, 쓰이는 곳]
+const LINES = [[32, "생계급여"], [40, "의료급여"], [48, "주거급여"], [50, "교육급여"], [60, "국민취업지원 1유형"], [75, "긴급복지"], [100, "중간값"], [120, ""], [150, ""], [180, ""], [200, ""]];
+function median(size, year) {
+  const t = M[year];
+  return size <= 7 ? t[size - 1] : t[6] + (t[6] - t[5]) * (size - 7);
+}
+function ratio(income, size, year) { return income / median(size, year) * 100; }
+window.calc = { median, ratio };
+$("income").addEventListener("input", (e) => { const n = Math.floor(num(e.target.value)); e.target.value = isFinite(n) && n ? n.toLocaleString("ko-KR") : ""; });
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-inc]"); if (b) { $("income").value = Number(b.dataset.inc).toLocaleString("ko-KR"); render(); } });
+function render() {
+  const size = Number($("size").value), year = $("year").value, income = Math.max(0, Math.floor(num($("income").value) || 0));
+  const m = median(size, year), p = ratio(income, size, year);
+  $("incomeKo").textContent = income ? korMoney(income) : "";
+  $("head").textContent = `${year}년 ${size}인 가구, 우리 집은`;
+  $("big").textContent = `중위소득 약 ${show(p, 1)}%`;
+  const next = LINES.find(([k]) => income <= Math.round(m * k / 100));
+  $("subLine").textContent = next ? `기준 중위소득 ${next[0]}% 이하에 들어요 (${won(m * next[0] / 100)}까지)` : "기준 중위소득 200%를 넘어요.";
+  $("s50").textContent = man(m / 2); $("s100").textContent = man(m); $("s150").textContent = man(m * 1.5);
+  $("rows").innerHTML = LINES.map(([k, name]) => {
+    const v = Math.round(m * k / 100), ok = income <= v;
+    return `<tr><td>${k}%${name ? ` <small style="color:var(--sub)">${name}</small>` : ""}</td><td>${won(v)}</td><td>${ok ? "<b>이하</b>" : "넘음"}</td></tr>`;
+  }).join("");
+}
+
+document.querySelector("main").addEventListener("input", (e) => { if (e.target.matches("input, select")) render(); });
+document.querySelector("main").addEventListener("change", (e) => { if (e.target.matches("input, select")) render(); });
+window.render = render;
+const h = location.hash.slice(1);
+if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
+</script>
+<script src="/assets/share.js?v=20261224d" defer></script>
+<script src="/assets/next.js?v=20261224d" defer></script>
+</body>
+</html>

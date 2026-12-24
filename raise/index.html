@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261224c">
+<link rel="stylesheet" href="/assets/site.css?v=20261224d">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "연봉 인상률 계산기", "url": "https://dohyun.co.kr/raise/", "description": "연봉 인상률 계산기: 지금 연봉과 인상률(%) 또는 새 연봉을 넣으면 오른 연봉, 월 실수령액이 실제로 얼마나 늘어나는지, 세금·4대보험으로 빠지는 몫과 실수령 인상률까지 바로 계산해요. 3%·5%·10% 인상 비교표도 함께 보여 줘요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "연봉 인상률 계산기", "item": "https://dohyun.co.kr/raise/"}]}</script>
@@ -106,7 +106,7 @@
   <p class="lead">연봉이 몇 % 오르면 매달 통장에 들어오는 돈이 실제로 얼마나 늘어나는지 계산해요.</p>
   <p class="verified">2026·2027년 4대보험 요율·소득세율 기준 (1월 1일부터 새 요율 자동 적용) · 연봉 실수령액 계산기와 같은 방식 (본인 기준, 비과세 식대 포함)</p>
 
-  <script src="/assets/rates.js?v=20261224c"></script>
+  <script src="/assets/rates.js?v=20261224d"></script>
   <div class="tabs" role="tablist" aria-label="입력 방식">
     <button type="button" role="tab" data-tab="pct" aria-selected="true">인상률(%)로</button>
     <button type="button" role="tab" data-tab="new" aria-selected="false">새 연봉으로</button>
@@ -213,6 +213,7 @@
       <a href="/severance/"><span class="ico" aria-hidden="true">🧾</span>퇴직금</a>
       <a href="/unemployment/"><span class="ico" aria-hidden="true">📋</span>실업급여</a>
       <a href="/pension/"><span class="ico" aria-hidden="true">👵</span>국민연금 수령액</a>
+      <a href="/median-income/"><span class="ico" aria-hidden="true">🏘️</span>중위소득</a>
       <a href="/savings/"><span class="ico" aria-hidden="true">🐷</span>예금·적금 이자</a>
       <a href="/loan/"><span class="ico" aria-hidden="true">🏦</span>대출 이자</a>
       <a href="/prepayment/"><span class="ico" aria-hidden="true">🔁</span>중도상환수수료</a>
@@ -305,7 +306,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261224c" defer></script>
-<script src="/assets/next.js?v=20261224c" defer></script>
+<script src="/assets/share.js?v=20261224d" defer></script>
+<script src="/assets/next.js?v=20261224d" defer></script>
 </body>
 </html>
