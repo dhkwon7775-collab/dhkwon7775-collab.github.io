@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "종합부동산세(종부세) 계산기", "url": "https://dohyun.co.kr/jongbu/", "description": "종부세 계산기: 주택 공시가격 합계와 주택 수를 넣으면 2026년 종합부동산세와 농어촌특별세를 바로 계산해요. 1세대 1주택 12억 원 공제, 공정시장가액비율 60%, 고령자·장기보유 세액공제(최대 80%), 3주택 이상 중과세율까지 반영해요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "종합부동산세(종부세) 계산기", "item": "https://dohyun.co.kr/jongbu/"}]}</script>
@@ -295,7 +295,7 @@ function render() {
   const r = jongbu({ price, count, age: Number($("age").value), hold: Number($("hold").value) });
   if (!r.base) { $("big").textContent = "0원"; $("subLine").textContent = `공시가격 합계가 ${korMoney(r.ded)} 이하라 종부세 대상이 아니에요`; $("sBase").textContent = "0원"; $("sRate").textContent = "-"; $("sCredit").textContent = "-"; $("rows").innerHTML = ""; return; }
   $("big").textContent = won(r.total);
-  $("subLine").textContent = `종부세 ${won(r.jb)} + 농어촌특별세 ${won(r.farm)} · 12월 15일까지 납부`;
+  $("subLine").textContent = `종부세 ${won(r.jb)} + 농어촌특별세 ${won(r.farm)} · 납부 기간 12월 1~15일`;
   $("sBase").textContent = korMoney(r.base); $("sRate").textContent = pct(r.rate); $("sCredit").textContent = r.creditRate ? Math.round(r.creditRate * 100) + "%" : "없음";
   $("rows").innerHTML = `<tr><td>공시가격 합계</td><td>${won(price)}</td></tr>
     <tr><td>기본공제 (${count === "1" ? "1세대 1주택" : "일반"})</td><td>−${won(r.ded)}</td></tr>
@@ -314,7 +314,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261207a" defer></script>
-<script src="/assets/next.js?v=20261207a" defer></script>
+<script src="/assets/share.js?v=20261224b" defer></script>
+<script src="/assets/next.js?v=20261224b" defer></script>
 </body>
 </html>

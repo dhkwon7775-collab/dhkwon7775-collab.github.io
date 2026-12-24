@@ -138,7 +138,7 @@
   .others a span { color: var(--sub); font-weight: 400; font-size: 14px; }
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "실업급여 계산기", "url": "https://dohyun.co.kr/unemployment/", "description": "월급, 나이, 고용보험 가입기간만 넣으면 2026년 기준 실업급여(구직급여) 하루 금액과 받는 기간, 총 받는 돈을 바로 계산해요. 상한 68,100원·하한 66,048원 반영.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "실업급여 계산기", "item": "https://dohyun.co.kr/unemployment/"}]}</script>
@@ -259,6 +259,12 @@
   <li>일할 의사와 능력이 있고, 받는 동안 구직 활동을 해야 해요.</li>
 </ul>
 <p>신청은 고용24에서 구직 등록 → 수급자격 신청 교육 → 고용센터 신청 순서예요. 퇴사 다음 날부터 12개월이 지나면 남은 날이 있어도 받을 수 없어요.</p>
+<h3>2027년 1월 1일 이후에 퇴사한다면</h3>
+<ul>
+  <li>하한액은 <b>퇴사한 날의 최저시급</b>으로 정해져요. 2027년 1월 1일 이후 퇴사하면 하루 8시간 기준 <b>68,480원</b>(10,700원 × 80% × 8시간)이에요.</li>
+  <li>그러면 지금 상한액 68,100원보다 하한액이 더 높아져요. 정부가 상한액을 하한액의 103%로 바꾸는 개정을 추진하고 있지만, 2026년 12월 24일까지 최종 확정 발표는 확인되지 않았어요.</li>
+  <li>이 계산기는 2026년에 퇴사한 경우의 기준이에요. 2027년 상한액이 확정되면 바로 고칠게요.</li>
+</ul>
 <p class="src">기준: 고용보험법 제45조~제50조, 2026년 구직급여 상한액 (고용노동부)</p>
   </section>
   <!-- explain:end -->
@@ -338,7 +344,7 @@
   <footer>계산 결과는 참고용이며, 실제 지급 여부와 금액은 고용센터 심사로 결정돼요.<br><a href="../about/" style="color:inherit">사이트 소개</a> · <a href="../privacy/" style="color:inherit">개인정보처리방침</a> · <a href="mailto:kdh7775@kakao.com" style="color:inherit">문의</a></footer>
 </main>
 
-<script src="/assets/rates.js?v=20261026b"></script>
+<script src="/assets/rates.js?v=20261224b"></script>
 <script>
 // ===== 요율은 /assets/rates.js 한 파일에서 관리해요 =====
 const MIN_WAGE = KR.R.minWage;                    // 최저시급
@@ -419,7 +425,7 @@ document.querySelectorAll("[data-age]").forEach((b) =>
 
 render();
 </script>
-<script src="/assets/share.js?v=20261207a" defer></script>
-<script src="/assets/next.js?v=20261207a" defer></script>
+<script src="/assets/share.js?v=20261224b" defer></script>
+<script src="/assets/next.js?v=20261224b" defer></script>
 </body>
 </html>

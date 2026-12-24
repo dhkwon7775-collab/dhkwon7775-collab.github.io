@@ -36,7 +36,7 @@
      crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <style>
   /* 첫 화면 전용 색: 아이보리 바탕 · 짙은 남색 · 샴페인 골드 (공통 디자인 위에 덮어써요) */
   :root {
@@ -302,7 +302,7 @@
   </footer>
 </main>
 
-<script src="/assets/rates.js?v=20261026b"></script>
+<script src="/assets/rates.js?v=20261224b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const R = KR.R;
@@ -355,10 +355,10 @@ $("sal").addEventListener("input", renderSalary);
 
 // English names for the dates in rates.js "events" (a date without a name here is skipped)
 const EVENTS_EN = {
-  "2026-11-19": ["Suneung (college entrance exam)", "Many offices open an hour late; flights pause during the listening test", ""],
+  "2027-11-18": ["Suneung (college entrance exam)", "Many offices open an hour late; flights pause during the listening test", ""],
   "2027-01-15": ["Year-end tax data opens", "Hometax · usually January 15", "/en/guide/korean-payslip-explained/"],
   "2027-01-25": ["VAT return deadline", "Sole proprietors", ""],
-  "2027-01-31": ["Car tax prepayment deadline", "Pay the year's car tax in January for a discount", ""],
+  "2027-02-01": ["Car tax prepayment deadline", "Pay the year's car tax in January for a discount", ""],
   "2027-05-31": ["Income tax return deadline", "Freelancers and the self-employed", ""],
 };
 function renderToday() {
@@ -381,7 +381,7 @@ function renderToday() {
   const cap = Math.min(R.rent.capMax, R.rent.baseRate + R.rent.capAdd);
   const bd = (R.rent.baseRateDate.match(/[0-9]+/g) || []).map(Number);
   const bdText = bd.length === 3 ? fmtDay(new Date(Date.UTC(bd[0], bd[1] - 1, bd[2])), { month: "short", day: "numeric", year: "numeric" }) : "";
-  stats.push(["/en/rent/", "Bank of Korea base rate", `${bdText} · legal rent conversion cap ${cap.toFixed(1)}%`, R.rent.baseRate.toFixed(2), "%"]);
+  stats.push(["/en/rent/", "Bank of Korea base rate", `${bdText} · legal rent conversion cap ${+cap.toFixed(2)}%`, R.rent.baseRate.toFixed(2), "%"]);
   const dmin = Math.floor(R.minWage * R.unemployment.minWageRatio * 8);
   stats.push(["", "Unemployment benefit, max a day", `Minimum ${won(dmin)} · tax-free`, won(R.unemployment.dailyMax), ""]);
   $("stats").innerHTML = stats.map(([href, k, em, v, unit, gold]) => {

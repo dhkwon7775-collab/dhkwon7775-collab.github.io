@@ -39,7 +39,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3091749426201866"
      crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <style>
   /* 첫 화면 전용 색: 아이보리 바탕 · 짙은 남색 · 샴페인 골드 (공통 디자인 위에 덮어써요) */
   :root {
@@ -310,7 +310,7 @@
   </footer>
 </main>
 
-<script src="/assets/rates.js?v=20261026b"></script>
+<script src="/assets/rates.js?v=20261224b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const R = KR.R;
@@ -385,7 +385,7 @@ function renderToday() {
   }
   // 3) 기준금리
   const cap = Math.min(R.rent.capMax, R.rent.baseRate + R.rent.capAdd);
-  stats.push(["/rent/", "기준금리", `${R.rent.baseRateDate} · 전월세 전환율 상한 ${cap.toFixed(1)}%`, R.rent.baseRate.toFixed(2), "%"]);
+  stats.push(["/rent/", "기준금리", `${R.rent.baseRateDate} · 전월세 전환율 상한 ${+cap.toFixed(2)}%`, R.rent.baseRate.toFixed(2), "%"]);
   // 4) 실업급여 하루
   const dmin = Math.floor(R.minWage * R.unemployment.minWageRatio * 8);
   stats.push(["/unemployment/", "실업급여 하루 최대", `최소 ${dmin.toLocaleString("ko-KR")}원 · 세금 없음`, R.unemployment.dailyMax.toLocaleString("ko-KR"), "원"]);

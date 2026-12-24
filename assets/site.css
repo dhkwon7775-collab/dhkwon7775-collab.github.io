@@ -335,3 +335,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+/* 아주 좁은 화면(360px 미만)에서 머리글이 넘치지 않게 */
+@media (max-width: 359px) {
+  .site-head .in { gap: 3px; }
+  .site-head .logo { font-size: 14px; gap: 4px; }
+  .site-head nav a { padding: 8px 3px; font-size: 12.5px; }
+  .site-head .lang a { padding: 8px 5px; font-size: 12px; }
+}

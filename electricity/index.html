@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "전기요금 계산기 (주택용 누진제)", "url": "https://dohyun.co.kr/electricity/", "description": "전기요금 계산기: 한 달 사용량(kWh)을 넣으면 주택용 누진제 구간별 전기요금, 기후환경요금·연료비조정요금·부가세·전력기금까지 넣은 실제 청구 금액을 계산해요. 전기장판·히터·에어컨 소비전력으로 한 달에 늘어나는 요금도 바로 확인해요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "전기요금 계산기 (주택용 누진제)", "item": "https://dohyun.co.kr/electricity/"}]}</script>
@@ -104,7 +104,7 @@
   <a class="crumb" href="../">← 생활 계산기 모음</a>
   <h1>전기요금 계산기 (주택용 누진제)</h1>
   <p class="lead">한 달에 쓴 전기(kWh)를 넣으면 고지서에 찍히는 금액을 계산하고, 가전제품을 더 쓰면 얼마나 늘어나는지 보여 줘요.</p>
-  <p class="verified">한국전력 주택용 저압 요금 기준 (2026년 11월 확인) · 기후환경요금 9원·연료비조정 +5원/kWh · 부가세 10%·전력기금 2.7%</p>
+  <p class="verified">한국전력 주택용 저압 요금 기준 (2026년 12월 확인, 2027년 1분기 동결) · 기후환경요금 9원·연료비조정 +5원/kWh · 부가세 10%·전력기금 2.7%</p>
 
   <section class="card">
     <div class="field">
@@ -164,7 +164,7 @@
 <ol>
   <li><b>기본요금:</b> 사용량 구간에 따라 910원·1,600원·7,300원</li>
   <li><b>전력량요금 (누진):</b> 200kWh까지 120원, 201~400kWh 214.6원, 400kWh 초과 307.3원 (여름 7~8월은 300·450kWh 기준)</li>
-  <li><b>기후환경요금</b> 1kWh당 9원, <b>연료비조정요금</b> 1kWh당 +5원(2026년 4분기)</li>
+  <li><b>기후환경요금</b> 1kWh당 9원, <b>연료비조정요금</b> 1kWh당 +5원(2027년 1분기까지 동결)</li>
   <li><b>부가가치세</b> 10%, <b>전력산업기반기금</b> 2.7%를 더하고 10원 미만은 버려요.</li>
 </ol>
 <h3>예시 (할인 없음)</h3>
@@ -177,7 +177,7 @@
   <li>기초생활수급자·장애인·다자녀·대가족 등은 복지 할인을 받을 수 있어요. 한전ON에서 신청해요.</li>
   <li>전기장판(150W)은 하루 8시간 써도 한 달 36kWh 정도라 전기히터(1,000W 이상)보다 훨씬 적게 나와요.</li>
 </ul>
-<p class="src">근거: 한국전력공사 기본공급약관 시행세칙(주택용 전력 저압), 2026년 4분기 연료비조정단가, 전기사업법 제51조(전력산업기반기금 2.7%)</p>
+<p class="src">근거: 한국전력공사 기본공급약관 시행세칙(주택용 전력 저압), 2027년 1분기 연료비조정단가(한국전력 2026년 12월 21일 발표), 전기사업법 제51조(전력산업기반기금 2.7%)</p>
   </section>
   <!-- explain:end -->
 
@@ -266,7 +266,7 @@ const ELEC = {
   tiers: { other: [200, 400], summer: [300, 450] },  // 구간 경계 (kWh)
   superUser: 736.2, superLine: 1000,    // 하계(7~8월)·동계(12~2월) 1,000kWh 초과분
   climate: 9.0,                         // 기후환경요금 (원/kWh)
-  fuel: 5.0,                            // 연료비조정요금 (원/kWh, 2026년 4분기)
+  fuel: 5.0,                            // 연료비조정요금 (원/kWh, 2027년 1분기까지 확정)
   vat: 0.1, fund: 0.027,                // 부가가치세 10%, 전력산업기반기금 2.7%
 };
 
@@ -327,7 +327,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261207a" defer></script>
-<script src="/assets/next.js?v=20261207a" defer></script>
+<script src="/assets/share.js?v=20261224b" defer></script>
+<script src="/assets/next.js?v=20261224b" defer></script>
 </body>
 </html>

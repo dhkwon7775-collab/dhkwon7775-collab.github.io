@@ -91,7 +91,7 @@
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; line-height: 1.9; }
   footer a { color: inherit; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261207a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Jeonse ↔ Wolse Calculator", "url": "https://dohyun.co.kr/en/rent/", "description": "Convert a Korean jeonse deposit into monthly rent (wolse) and back, and check whether a landlord's conversion rate exceeds the legal cap (Bank of Korea base rate + 2%p).", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Korea Calc", "item": "https://dohyun.co.kr/en/"}, {"@type": "ListItem", "position": 2, "name": "Jeonse ↔ Wolse Calculator", "item": "https://dohyun.co.kr/en/rent/"}]}</script>
@@ -109,7 +109,7 @@
 <main>
   <h1>Jeonse ↔ Wolse Calculator</h1>
   <p class="lead">Korea's unique rental system lets you trade a bigger deposit for lower monthly rent. Convert between them and check the legal conversion cap.</p>
-  <p class="verified">Checked October 22, 2026 · Bank of Korea base rate 3.00%, legal conversion cap 5.0%</p>
+  <p class="verified">Checked December 24, 2026 · Bank of Korea base rate 3.25%, legal conversion cap 5.25%</p>
 
   <div class="modes" role="tablist" style="--n:3">
     <button type="button" role="tab" data-tab="toMonthly" aria-selected="true">Jeonse → Wolse</button>
@@ -143,7 +143,7 @@
     <h2>How jeonse and wolse are converted</h2>
 <h3>Formulas</h3>
 <div class="tbl"><table><thead><tr><th>Direction</th><th>Calculation</th></tr></thead><tbody><tr><td>Jeonse → monthly rent</td><td>rent = (jeonse − new deposit) × rate ÷ 12</td></tr><tr><td>Monthly rent → jeonse</td><td>jeonse = deposit + rent × 12 ÷ rate</td></tr><tr><td>Find the rate</td><td>rate = rent × 12 ÷ (jeonse − deposit)</td></tr></tbody></table></div>
-<p>When a deposit is converted to rent during a lease or at renewal, the rate is capped at the lower of <b>10%</b> or the <b>Bank of Korea base rate + 2 percentage points</b> — 5.0% with a 3.00% base rate.</p>
+<p>When a deposit is converted to rent during a lease or at renewal, the rate is capped at the lower of <b>10%</b> or the <b>Bank of Korea base rate + 2 percentage points</b> — 5.25% with the 3.25% base rate set on November 26, 2026.</p>
 <h3>Examples (5% rate)</h3>
 <ul>
   <li>Jeonse ₩300 million → deposit ₩100 million + rent: ₩200 million × 5% ÷ 12 = about <b>₩833,000 a month</b>.</li>
@@ -165,7 +165,7 @@
   <footer>Results are estimates for reference only. Check with your employer or the relevant Korean agency for official figures.<br>
   <a href="/about/" lang="ko">About (Korean)</a> · <a href="/privacy/" lang="ko">Privacy policy (Korean)</a> · <a href="mailto:kdh7775@kakao.com">Contact</a></footer>
 </main>
-<script src="/assets/rates.js?v=20261026b"></script>
+<script src="/assets/rates.js?v=20261224b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const won = (n) => "\u20a9" + Math.round(n).toLocaleString("en-US");
@@ -209,7 +209,7 @@ let tab = "toMonthly";
 // 한국어 전월세 계산기와 같은 계산
 function render() {
   document.querySelectorAll("[data-show]").forEach((el) => (el.hidden = !el.dataset.show.split(" ").includes(tab)));
-  $("rateHint").textContent = `Legal cap ${fmtPct(LEGAL)} (base rate ${fmtPct(BASE_RATE)} + ${KR.R.rent.capAdd}%p, as of ${KR.R.rent.baseRateDate})`;
+  $("rateHint").textContent = `Legal cap ${fmtPct(LEGAL)} (base rate ${fmtPct(BASE_RATE)} + ${KR.R.rent.capAdd}%p, set ${KR.R.rent.baseRateDate.replace(/([0-9]+)년 ([0-9]+)월 ([0-9]+)일/, (_, y, m, d) => new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short', day: 'numeric' }))})`;
   const J = parse($("jeonse").value), D = parse($("deposit").value), M = parse($("monthly").value);
   const r = pct($("convRate").value) / 100, loan = pct($("loanRate").value) / 100;
   const flag = $("flag");
@@ -252,6 +252,6 @@ $("convRate").value = String(LEGAL);
 render();
 
 </script>
-<script src="/assets/share.js?v=20261207a" defer></script>
+<script src="/assets/share.js?v=20261224b" defer></script>
 </body>
 </html>
