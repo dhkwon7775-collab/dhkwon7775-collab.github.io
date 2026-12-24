@@ -1,5 +1,5 @@
 /* =====================================================================
-   생활 계산기 요율·세율 모음 (2026년 기준)
+   생활 계산기 요율·세율 모음 (2026년 기준 + 2027년 1월 1일부터 바뀔 값)
    → 이 파일 하나만 고치면 연봉·알바·연말정산·퇴직금·실업급여·전월세 계산기에 모두 반영돼요.
 
    언제 확인할까요?
@@ -15,6 +15,10 @@
    2) python -I _tools/check_rates.py <사이트 폴더>  → 글·자주 묻는 질문에 적힌 예전 숫자 찾기
    3) 모든 html의 rates.js ?v= 값을 올려서 방문자 브라우저에 바로 반영
 
+   새해 자동 전환
+   - "next"에 적은 값은 from 날짜(한국 시간)가 되면 저절로 적용돼요. 연말정산만 지난해 요율(KR.settle)을 써요.
+   - 1월에 정리할 때: next 값을 위로 옮기고 next 를 지워요. 단, yearend 는 2월 정산이 끝날 때까지 지난해 요율이어야 해요.
+
    표 읽는 법
    - 금액은 원, 비율은 소수 (0.0475 = 4.75%)
    - [상한, …] 구간 표에서 상한이 null이면 "그 위 전부"예요.
@@ -22,7 +26,7 @@
 (function () {
   const R = /*JSON-START*/{
     "year": 2026,
-    "checkedAt": "2026년 10월",
+    "checkedAt": "2026년 12월",
 
     "insurance": {
       "pension": 0.0475,
@@ -174,6 +178,14 @@
       "vat": 0.1
     },
 
+    "next": {
+      "year": 2027,
+      "from": "2027-01-01",
+      "minWage": 10700,
+      "insurance": { "pension": 0.05, "care": 0.139 },
+      "hourly": { "bizTax": 0.02 }
+    },
+
     "minWageNext": { "year": 2027, "value": 10700, "from": "2027-01-01" },
 
     "events": [
@@ -184,6 +196,19 @@
       ["2027-11-18", "수능", "2028학년도 · 첫 통합형 수능", "/dday/#suneung"]
     ]
   }/*JSON-END*/;
+
+  // ===== 새해 자동 전환 (한국 시간 기준, 시험용: 주소 끝에 ?today=2027-01-02) =====
+  const pick = (r) => ({ year: r.year, minWage: r.minWage, insurance: { ...r.insurance }, hourly: { ...r.hourly } });
+  const settle = pick(R);                       // 연말정산용: 번 해(귀속연도)의 요율
+  const years = { [R.year]: settle };           // 연도별 요율 (실업급여: 퇴사한 해로 고르기)
+  if (R.next) {
+    const N = R.next;
+    const next = { year: N.year, minWage: N.minWage, insurance: { ...R.insurance, ...N.insurance }, hourly: { ...R.hourly, ...N.hourly } };
+    years[N.year] = next;
+    const q = new URLSearchParams(location.search).get("today");
+    const today = /^\d{4}-\d{2}-\d{2}$/.test(q || "") ? q : new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    if (today >= N.from) { Object.assign(R, pick(next)); R.minWageNext = null; }
+  }
 
   const lim = (x) => (x === null ? Infinity : x);
   // [상한, 기본값, 비율, 시작점] 구간 표: 기본값 + (값 - 시작점) × 비율
@@ -234,5 +259,5 @@
     return Math.min(R.rent.capMax, R.rent.baseRate + R.rent.capAdd);
   }
 
-  window.KR = { R, earnedDeduction, baseTax, earnedTaxCredit, childCredit, serviceDeduction, convertedDeduction, legalConversionCap };
+  window.KR = { R, years, settle, earnedDeduction, baseTax, earnedTaxCredit, childCredit, serviceDeduction, convertedDeduction, legalConversionCap };
 })();

@@ -16,10 +16,10 @@
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#f6f4ef">
-<title>Korea Unemployment Benefit Calculator 2026 | Daily Amount, Duration & Total</title>
-<meta name="description" content="Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. Based on 2026 rules.">
-<meta property="og:title" content="Korea Unemployment Benefit Calculator 2026 | Daily Amount, Duration & Total">
-<meta property="og:description" content="Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. Based on 2026 rules.">
+<title>Korea Unemployment Benefit Calculator 2026 & 2027 | Daily Amount, Duration & Total</title>
+<meta name="description" content="Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. 2026 rules, plus the 2027 minimum of ₩68,480.">
+<meta property="og:title" content="Korea Unemployment Benefit Calculator 2026 & 2027 | Daily Amount, Duration & Total">
+<meta property="og:description" content="Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. 2026 rules, plus the 2027 minimum of ₩68,480.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dohyun.co.kr/en/unemployment/">
 <meta property="og:image" content="https://dohyun.co.kr/assets/og/en-unemployment.png">
@@ -91,9 +91,9 @@
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; line-height: 1.9; }
   footer a { color: inherit; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261224b">
+<link rel="stylesheet" href="/assets/site.css?v=20261224c">
 <!-- schema:start -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Korea Unemployment Benefit Calculator", "url": "https://dohyun.co.kr/en/unemployment/", "description": "Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. Based on 2026 rules.", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Korea Unemployment Benefit Calculator", "url": "https://dohyun.co.kr/en/unemployment/", "description": "Estimate Korean unemployment benefits (구직급여): daily amount (₩66,048–₩68,100 for 8 hours), how many days you can receive them by age and insured period, and the total. 2026 rules, plus the 2027 minimum of ₩68,480.", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Korea Calc", "item": "https://dohyun.co.kr/en/"}, {"@type": "ListItem", "position": 2, "name": "Korea Unemployment Benefit Calculator", "item": "https://dohyun.co.kr/en/unemployment/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who can get unemployment benefits?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least 180 days of employment insurance coverage in the 18 months before leaving, and you must have lost your job involuntarily (layoff, contract end, recommended resignation and similar). Quitting voluntarily usually doesn't qualify unless there is an accepted reason such as unpaid wages or workplace harassment."}}, {"@type": "Question", "name": "Can foreigners receive it?", "acceptedAnswer": {"@type": "Answer", "text": "F-2, F-5 and F-6 visa holders are covered like Korean workers. For other visas it depends on the visa type and whether you were enrolled in employment insurance — check your status with the Employment Center (call 1350)."}}, {"@type": "Question", "name": "How do I apply?", "acceptedAnswer": {"@type": "Answer", "text": "Register as a job seeker on Work24 (work24.go.kr), attend the online or in-person orientation, then apply for benefits at your local Employment Center. You must keep looking for work and report your job search regularly."}}, {"@type": "Question", "name": "Is it taxed?", "acceptedAnswer": {"@type": "Answer", "text": "No. Unemployment benefits are tax-free and no social insurance is deducted."}}]}</script>
 <!-- schema:end -->
@@ -109,9 +109,16 @@
 <main>
   <h1>Korea Unemployment Benefit Calculator</h1>
   <p class="lead">If you lose your job through no fault of your own, Korean employment insurance pays a daily job-seeker allowance. Enter your last wage and insured period to estimate it.</p>
-  <p class="verified">Checked October 2026 · daily maximum ₩68,100, minimum ₩66,048 (8 hours) · 60% of average wage</p>
+  <p class="verified">Checked December 2026 · leaving in 2026: ₩66,048–₩68,100 a day, leaving in 2027: minimum ₩68,480 (8 hours) · 60% of average wage</p>
 
   <section class="card">
+    <div class="field">
+      <label for="leaveYear">Last day of work</label>
+      <select id="leaveYear" style="width:100%;font:inherit;font-size:16px;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--text)">
+        <option value="2026">By December 31, 2026</option>
+        <option value="2027">From January 1, 2027</option>
+      </select>
+    </div>
     <div class="field"><label for="wage">Monthly wage before tax (average of last 3 months)</label><div class="input-wrap pre"><span class="unit">₩</span><input id="wage" type="text" inputmode="numeric" value="3,000,000" autocomplete="off"></div></div>
     <div class="quick" style="margin:-8px 0 18px">
       <button type="button" data-set="2500000">2.5M</button><button type="button" data-set="3000000">3M</button>
@@ -155,11 +162,12 @@
 <ol>
   <li><b>Average daily wage:</b> wages for the last 3 months ÷ days in that period.</li>
   <li><b>Daily benefit</b> = 60% of the average daily wage.</li>
-  <li><b>Cap and floor:</b> at most ₩68,100 a day; at least 80% of the minimum wage × daily hours (₩66,048 for 8 hours).</li>
+  <li><b>Cap and floor:</b> at most ₩68,100 a day; at least 80% of the minimum wage × daily hours (for 8 hours: ₩66,048 if you leave in 2026, ₩68,480 if you leave in 2027).</li>
   <li><b>Total</b> = daily benefit × benefit days (120–270 days, by age and insured period).</li>
 </ol>
-<h3>Examples (under 50, insured 1–3 years = 150 days)</h3>
+<h3>Examples (leaving in 2026, under 50, insured 1–3 years = 150 days)</h3>
 <div class="tbl"><table><thead><tr><th>Monthly pay before leaving</th><th>60% amount</th><th>Actual daily benefit</th><th>Total</th></tr></thead><tbody><tr><td>₩2 million</td><td>₩39,452</td><td>₩66,048 (floor)</td><td>₩9,907,200</td></tr><tr><td>₩3 million</td><td>₩59,178</td><td>₩66,048 (floor)</td><td>₩9,907,200</td></tr><tr><td>₩4 million</td><td>₩78,904</td><td>₩68,100 (cap)</td><td>₩10,215,000</td></tr></tbody></table></div>
+<p><b>Leaving in 2027:</b> the ₩68,480 floor is above the current ₩68,100 cap. The government plans to raise the cap, but the new amount was not confirmed as of December 24, 2026, so the calculator uses the floor.</p>
 <p>Because of the cap and floor, the daily amount is similar for most people. The <b>number of days</b> makes the biggest difference.</p>
 <h3>Who qualifies</h3>
 <ul>
@@ -178,7 +186,7 @@
   <footer>Results are estimates for reference only. Check with your employer or the relevant Korean agency for official figures.<br>
   <a href="/about/" lang="ko">About (Korean)</a> · <a href="/privacy/" lang="ko">Privacy policy (Korean)</a> · <a href="mailto:kdh7775@kakao.com">Contact</a></footer>
 </main>
-<script src="/assets/rates.js?v=20261224b"></script>
+<script src="/assets/rates.js?v=20261224c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const won = (n) => "\u20a9" + Math.round(n).toLocaleString("en-US");
@@ -214,18 +222,20 @@ function tabs(cb) {
 }
 
 
-const U = KR.R.unemployment, MIN = KR.R.minWage;
+const U = KR.R.unemployment;
+$("leaveYear").value = String(KR.R.year);
 let age = "young";
 // same calculation as the Korean unemployment calculator (/unemployment/)
 function calc(monthlyWage, hours, period) {
   const avgDaily = (monthlyWage * 12) / 365;
   const raw = Math.floor(avgDaily * U.replaceRate);
-  const dailyMin = Math.floor(MIN * U.minWageRatio * hours);
+  const dailyMin = Math.floor(KR.years[$("leaveYear").value].minWage * U.minWageRatio * hours);
+  const dailyMax = Math.max(U.dailyMax, dailyMin); // the 2027 floor is above the old cap
   let daily = raw, applied = "";
-  if (raw >= U.dailyMax) { daily = U.dailyMax; applied = "maximum"; }
+  if (raw >= dailyMax) { daily = dailyMax; applied = dailyMin > U.dailyMax ? "minimum" : "maximum"; }
   else if (raw < dailyMin) { daily = dailyMin; applied = "minimum"; }
   const days = U.days[age][period];
-  return { avgDaily, raw, dailyMin, daily, applied, days, total: daily * days };
+  return { avgDaily, raw, dailyMin, noMax: dailyMin > U.dailyMax, daily, applied, days, total: daily * days };
 }
 window.calc = calc;
 function render() {
@@ -239,13 +249,14 @@ function render() {
   $("rows").innerHTML = `
     <tr><td>Average daily wage</td><td>${won(r.avgDaily)}</td></tr>
     <tr><td>${+(U.replaceRate * 100).toFixed(1)}% of that</td><td>${won(r.raw)}</td></tr>
-    <tr><td>Allowed range per day</td><td>${won(r.dailyMin)} – ${won(U.dailyMax)}</td></tr>
+    <tr><td>Allowed range per day</td><td>${r.noMax ? `${won(r.dailyMin)} (new maximum not set yet)` : `${won(r.dailyMin)} – ${won(U.dailyMax)}${$("leaveYear").value === "2027" ? " (2026 maximum; 2027 not set yet)" : ""}`}</td></tr>
     <tr class="total"><td>Benefit per day</td><td>${won(r.daily)}</td></tr>
     <tr class="total"><td>Total (${r.days} days)</td><td>${won(r.total)}</td></tr>`;
 }
 money("wage", render);
 steppers(render);
 $("period").addEventListener("change", render);
+$("leaveYear").addEventListener("change", render);
 document.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click", () => { $("wage").value = Number(b.dataset.set).toLocaleString("en-US"); render(); }));
 document.querySelectorAll("[data-age]").forEach((b) => b.addEventListener("click", () => {
   age = b.dataset.age;
@@ -256,6 +267,6 @@ window.render = render;
 render();
 
 </script>
-<script src="/assets/share.js?v=20261224b" defer></script>
+<script src="/assets/share.js?v=20261224c" defer></script>
 </body>
 </html>
