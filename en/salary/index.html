@@ -91,7 +91,7 @@
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; line-height: 1.9; }
   footer a { color: inherit; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261224e">
+<link rel="stylesheet" href="/assets/site.css?v=20261230a">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Korea Take-home Pay Calculator", "url": "https://dohyun.co.kr/en/salary/", "description": "Korea take-home salary calculator for 2026 and 2027, for Korean and foreign workers (including E-9/EPS). Enter your annual salary to see National Pension, Health Insurance, Employment Insurance and income tax deductions, or work backwards from your net pay.", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Korea Calc", "item": "https://dohyun.co.kr/en/"}, {"@type": "ListItem", "position": 2, "name": "Korea Take-home Pay Calculator", "item": "https://dohyun.co.kr/en/salary/"}]}</script>
@@ -109,7 +109,7 @@
 <main>
   <h1>Korea Take-home Pay Calculator</h1>
   <p class="lead">See how much of your Korean salary actually reaches your bank account each month, after social insurance and income tax.</p>
-  <p class="verified">Checked December 2026 · National Pension 4.75% (5% in 2027), Health Insurance 3.595%, Long-term Care 13.14% of health premium (13.90% in 2027), Employment Insurance 0.9% · switches to 2027 rates on January 1</p>
+  <p class="verified">Checked December 2026 · National Pension 4.75% (5% in 2027), Health Insurance 3.595%, Long-term Care 13.14% of health premium (13.90% in 2027), Employment Insurance 0.9% (1.0% in 2027) · switches to 2027 rates on January 1</p>
 
   <div class="modes" role="tablist" aria-label="Direction">
     <button type="button" role="tab" data-tab="forward" aria-selected="true">Salary → Take-home</button>
@@ -150,13 +150,13 @@
 <ol>
   <li><b>Monthly pay:</b> annual salary ÷ 12 (÷ 13 if your contract includes severance in the salary).</li>
   <li><b>Tax-free items:</b> a meal allowance of up to ₩200,000 a month is not taxed or insured.</li>
-  <li><b>Social insurance:</b> National Pension 4.75% (5% in 2027), Health Insurance 3.595%, Long-term Care 13.14% of the health premium (13.90% in 2027), Employment Insurance 0.9%.</li>
+  <li><b>Social insurance:</b> National Pension 4.75% (5% in 2027), Health Insurance 3.595%, Long-term Care 13.14% of the health premium (13.90% in 2027), Employment Insurance 0.9% (1.0% in 2027).</li>
   <li><b>Income tax:</b> annual pay minus the earned income deduction, personal deductions and insurance, taxed at 6–45%, minus tax credits, divided by 12. Local income tax is 10% of that.</li>
   <li><b>Take-home pay</b> = monthly pay − insurance − income tax − local income tax.</li>
 </ol>
 <h3>Examples (2026, single, ₩200,000 tax-free meal allowance)</h3>
 <div class="tbl"><table><thead><tr><th>Annual salary</th><th>Monthly gross</th><th>Total deductions</th><th>Take-home</th></tr></thead><tbody><tr><td>₩30 million</td><td>₩2,500,000</td><td>₩246,390</td><td>₩2,253,610</td></tr><tr><td>₩50 million</td><td>₩4,166,667</td><td>₩600,990</td><td>₩3,565,677</td></tr><tr><td>₩100 million</td><td>₩8,333,333</td><td>₩1,734,310</td><td>₩6,599,023</td></tr></tbody></table></div>
-<p>With the 2027 rates, take-home pay becomes about ₩2,247,530, ₩3,556,477 and ₩6,585,263. The calculator switches to 2027 rates on January 1, 2027.</p>
+<p>With the 2027 rates, take-home pay becomes about ₩2,245,300, ₩3,553,157 and ₩6,579,273. The calculator switches to 2027 rates on January 1, 2027.</p>
 <h3>Good to know</h3>
 <ul>
   <li>Monthly income tax is a prepayment. The exact tax is settled in the year-end tax settlement each February.</li>
@@ -174,7 +174,7 @@
   <footer>Results are estimates for reference only. Check with your employer or the relevant Korean agency for official figures.<br>
   <a href="/about/" lang="ko">About (Korean)</a> · <a href="/privacy/" lang="ko">Privacy policy (Korean)</a> · <a href="mailto:kdh7775@kakao.com">Contact</a></footer>
 </main>
-<script src="/assets/rates.js?v=20261224e"></script>
+<script src="/assets/rates.js?v=20261230a"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const won = (n) => "\u20a9" + Math.round(n).toLocaleString("en-US");
@@ -287,6 +287,6 @@ document.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click
 render();
 
 </script>
-<script src="/assets/share.js?v=20261224e" defer></script>
+<script src="/assets/share.js?v=20261230a" defer></script>
 </body>
 </html>

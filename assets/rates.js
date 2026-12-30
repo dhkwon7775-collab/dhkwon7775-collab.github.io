@@ -188,7 +188,8 @@
       "year": 2027,
       "from": "2027-01-01",
       "minWage": 10700,
-      "insurance": { "pension": 0.05, "care": 0.139 },
+      "insurance": { "pension": 0.05, "care": 0.139, "employ": 0.01 },
+      "unemployment": { "dailyMax": 70568 },
       "hourly": { "bizTax": 0.02 }
     },
 
@@ -204,16 +205,16 @@
   }/*JSON-END*/;
 
   // ===== 새해 자동 전환 (한국 시간 기준, 시험용: 주소 끝에 ?today=2027-01-02) =====
-  const pick = (r) => ({ year: r.year, minWage: r.minWage, insurance: { ...r.insurance }, hourly: { ...r.hourly } });
+  const pick = (r) => ({ year: r.year, minWage: r.minWage, dailyMax: r.dailyMax || r.unemployment.dailyMax, insurance: { ...r.insurance }, hourly: { ...r.hourly } });
   const settle = pick(R);                       // 연말정산용: 번 해(귀속연도)의 요율
   const years = { [R.year]: settle };           // 연도별 요율 (실업급여: 퇴사한 해로 고르기)
   if (R.next) {
     const N = R.next;
-    const next = { year: N.year, minWage: N.minWage, insurance: { ...R.insurance, ...N.insurance }, hourly: { ...R.hourly, ...N.hourly } };
+    const next = { year: N.year, minWage: N.minWage, dailyMax: (N.unemployment || R.unemployment).dailyMax, insurance: { ...R.insurance, ...N.insurance }, hourly: { ...R.hourly, ...N.hourly } };
     years[N.year] = next;
     const q = new URLSearchParams(location.search).get("today");
     const today = /^\d{4}-\d{2}-\d{2}$/.test(q || "") ? q : new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-    if (today >= N.from) { Object.assign(R, pick(next)); R.minWageNext = null; }
+    if (today >= N.from) { Object.assign(R, pick(next)); R.unemployment.dailyMax = next.dailyMax; R.minWageNext = null; }
   }
 
   const lim = (x) => (x === null ? Infinity : x);

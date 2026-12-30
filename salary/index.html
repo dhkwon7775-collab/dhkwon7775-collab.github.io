@@ -128,7 +128,7 @@
   .note { font-size: 12px; color: var(--sub); }
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261224e">
+<link rel="stylesheet" href="/assets/site.css?v=20261230a">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "연봉 실수령액 계산기", "url": "https://dohyun.co.kr/salary/", "description": "2026·2027년 연봉 실수령액 계산기. 2027년 1월 1일부터 새 4대보험 요율로 계산해요. 연봉을 넣으면 4대보험·소득세를 빼고 매달 받는 금액을, 반대로 월 실수령액을 넣으면 내 연봉이 얼마인지 거꾸로 계산해 드려요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "연봉 실수령액 계산기", "item": "https://dohyun.co.kr/salary/"}]}</script>
@@ -148,7 +148,7 @@
   <a class="crumb" href="../">← 생활 계산기 모음</a>
   <h1>연봉 실수령액 계산기</h1>
   <p class="lead">4대보험과 세금을 빼고 매달 통장에 들어오는 돈을 계산해요.</p>
-  <p class="verified">2026년 12월 기준 확인 · 국민연금 4.75%(2027년 5%), 건강보험 3.595%, 장기요양 13.14%(2027년 13.9%), 고용보험 0.9% · 2027년 요율은 1월 1일부터 자동 적용</p>
+  <p class="verified">2026년 12월 기준 확인 · 국민연금 4.75%(2027년 5%), 건강보험 3.595%, 장기요양 13.14%(2027년 13.9%), 고용보험 0.9%(2027년 1.0%) · 2027년 요율은 1월 1일부터 자동 적용</p>
 
   <div class="modes" role="tablist" aria-label="계산 방향">
     <button type="button" role="tab" data-tab="forward" aria-selected="true">연봉 → 실수령액</button>
@@ -231,7 +231,7 @@
 <ol>
   <li><b>월급 구하기:</b> 연봉 ÷ 12. 퇴직금이 연봉에 포함된 계약이면 ÷ 13으로 나눠야 해요.</li>
   <li><b>비과세 빼기:</b> 식대(월 20만 원까지) 같은 비과세 수당은 4대보험과 세금을 매기지 않아요.</li>
-  <li><b>4대보험:</b> 남은 금액에 국민연금 4.75%(2027년 5%), 건강보험 3.595%, 장기요양(건강보험료의 13.14%, 2027년 13.90%), 고용보험 0.9%를 곱해요.</li>
+  <li><b>4대보험:</b> 남은 금액에 국민연금 4.75%(2027년 5%), 건강보험 3.595%, 장기요양(건강보험료의 13.14%, 2027년 13.90%), 고용보험 0.9%(2027년 1.0%)를 곱해요.</li>
   <li><b>소득세:</b> 연간 총급여에서 근로소득공제·인적공제·보험료 공제를 뺀 과세표준에 6~45% 세율을 매기고, 근로소득 세액공제를 뺀 뒤 12로 나눠요. 지방소득세는 소득세의 10%예요.</li>
   <li><b>실수령액:</b> 월급 − 4대보험 − 소득세 − 지방소득세</li>
 </ol>
@@ -245,10 +245,10 @@
   <li>국민연금은 월 소득 659만 원까지만 보험료를 매겨서, 그 이상은 보험료가 더 늘지 않아요.</li>
 </ul>
 <h3>2027년 1월부터 4대보험이 이만큼 늘어요</h3>
-<p>국민연금 보험료(근로자 몫)가 4.75% → <b>5%</b>, 장기요양보험료가 건강보험료의 13.14% → <b>13.90%</b>로 올라요. 건강보험(3.595%)은 그대로예요. 고용보험을 0.9%에서 1.0%로 올리는 안은 2026년 12월 24일까지 확정(공포)되지 않아 0.9%로 계산해요.</p>
-<div class="tbl"><table><thead><tr><th>연봉</th><th>2026년 4대보험 (월)</th><th>2027년 4대보험 (월)</th><th>늘어나는 돈</th></tr></thead><tbody><tr><td>3,000만 원</td><td>223,490원</td><td>229,870원</td><td>+6,380원</td></tr><tr><td>5,000만 원</td><td>385,430원</td><td>396,440원</td><td>+11,010원</td></tr><tr><td>1억 원</td><td>717,020원</td><td>735,720원</td><td>+18,700원</td></tr></tbody></table></div>
-<p>식대 비과세 월 20만 원 기준이에요. 늘어난 보험료만큼 소득세는 아주 조금 줄어서, 2027년 실수령액은 연봉 3,000만 원이면 <b>2,247,530원</b>, 5,000만 원이면 <b>3,556,477원</b>, 1억 원이면 <b>6,585,263원</b>이에요. 연봉이 오른다면 <a href="/raise/">연봉 인상률 계산기</a>로 실제로 늘어나는 금액을 확인해 보세요.</p>
-<p class="src">기준: 국민연금공단·국민건강보험공단 2026년 요율(2027년 국민연금 5%, 장기요양 13.90% 결정), 국세청 근로소득 간이세액표 방식</p>
+<p>국민연금 보험료(근로자 몫)가 4.75% → <b>5%</b>, 장기요양보험료가 건강보험료의 13.14% → <b>13.90%</b>로 올라요. 고용보험료도 0.9% → <b>1.0%</b>로 올라요(2026년 12월 29일 국무회의 의결). 건강보험(3.595%)은 그대로예요.</p>
+<div class="tbl"><table><thead><tr><th>연봉</th><th>2026년 4대보험 (월)</th><th>2027년 4대보험 (월)</th><th>늘어나는 돈</th></tr></thead><tbody><tr><td>3,000만 원</td><td>223,490원</td><td>232,170원</td><td>+8,680원</td></tr><tr><td>5,000만 원</td><td>385,430원</td><td>400,410원</td><td>+14,980원</td></tr><tr><td>1억 원</td><td>717,020원</td><td>743,860원</td><td>+26,840원</td></tr></tbody></table></div>
+<p>식대 비과세 월 20만 원 기준이에요. 늘어난 보험료만큼 소득세는 아주 조금 줄어서, 2027년 실수령액은 연봉 3,000만 원이면 <b>2,245,300원</b>, 5,000만 원이면 <b>3,553,157원</b>, 1억 원이면 <b>6,579,273원</b>이에요. 연봉이 오른다면 <a href="/raise/">연봉 인상률 계산기</a>로 실제로 늘어나는 금액을 확인해 보세요.</p>
+<p class="src">기준: 국민연금공단·국민건강보험공단 2026년 요율(2027년 국민연금 5%, 장기요양 13.90%), 고용노동부 2026년 12월 29일 발표(고용보험 1.0%), 국세청 근로소득 간이세액표 방식</p>
   </section>
   <!-- explain:end -->
 
@@ -329,7 +329,7 @@
   <footer>계산 결과는 참고용이며, 실제 급여와 차이가 있을 수 있어요.<br><a href="../about/" style="color:inherit">사이트 소개</a> · <a href="../privacy/" style="color:inherit">개인정보처리방침</a> · <a href="mailto:kdh7775@kakao.com" style="color:inherit">문의</a></footer>
 </main>
 
-<script src="/assets/rates.js?v=20261224e"></script>
+<script src="/assets/rates.js?v=20261230a"></script>
 <script>
 // ===== 요율·세율은 /assets/rates.js 한 파일에서 관리해요 =====
 const RATES = { ...KR.R.insurance, localTax: KR.R.incomeTax.localRate };
@@ -499,7 +499,7 @@ $("ratesNote").textContent =
 
 render();
 </script>
-<script src="/assets/share.js?v=20261224e" defer></script>
-<script src="/assets/next.js?v=20261224e" defer></script>
+<script src="/assets/share.js?v=20261230a" defer></script>
+<script src="/assets/next.js?v=20261230a" defer></script>
 </body>
 </html>

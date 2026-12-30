@@ -5,8 +5,80 @@
     <link>https://dohyun.co.kr/</link>
     <description>연봉 실수령액, 퇴직금, 실업급여, 육아휴직, 이자, 퍼센트 등 생활 계산기와 쉽게 정리한 생활 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://dohyun.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>부가세 신고 총정리: 1월 25일 확정신고, 일반과세자·간이과세자 계산법과 절세 팁</title>
+      <link>https://dohyun.co.kr/guide/vat-return-guide/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/guide/vat-return-guide/</guid>
+      <description>개인사업자 부가가치세 신고 기한(1월 25일·7월 25일), 일반과세자와 간이과세자 세금 계산법을 예시로 정리했어요. 간이과세 기준 1억 400만 원, 납부 면제 4,800만 원, 카드 매출 1.3% 공제, 매입세액 공제 받는 법까지 알려 드려요.</description>
+      <category>가이드</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>퇴직금 계산 방법 총정리: 평균임금 구하는 법부터 세금, 받는 날짜까지</title>
+      <link>https://dohyun.co.kr/guide/severance-pay-guide/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/guide/severance-pay-guide/</guid>
+      <description>퇴직금은 1일 평균임금 × 30일 × 재직일수/365로 계산해요. 평균임금 구하는 법, 상여금·연차수당 넣는 법, 퇴직소득세, 14일 지급 기한과 IRP까지 예시로 정리했어요.</description>
+      <category>가이드</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027년 달라지는 것 총정리: 최저임금 10,700원, 국민연금 10%, 4대보험·공휴일·육아 지원</title>
+      <link>https://dohyun.co.kr/guide/changes-2027/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/guide/changes-2027/</guid>
+      <description>2027년 1월부터 바뀌는 것을 생활에 맞춰 정리했어요. 최저임금 10,700원, 국민연금 보험료율 10%, 건강보험료 동결과 장기요양보험료 인상, 월급 300만 원 직장인의 4대보험 변화, 고용보험·실업급여 변화, 노동절·제헌절 공휴일과 대체공휴일, 아동수당 확대까지.</description>
+      <category>가이드</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>생활 가이드 | 4대보험·실업급여·퇴직금·최저임금·연말정산 총정리</title>
+      <link>https://dohyun.co.kr/guide/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/guide/</guid>
+      <description>2026년 4대보험 요율, 실업급여 조건, 퇴직금 계산법, 최저임금, 연말정산까지 꼭 알아야 할 생활 정보를 쉽게 정리했어요.</description>
+      <category>가이드</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부가세 계산기 | 부가세 10% 포함·별도 금액, 신고 때 낼 세금 (일반·간이과세자)</title>
+      <link>https://dohyun.co.kr/vat/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/vat/</guid>
+      <description>부가세 계산기: 공급가액에 부가세 10%를 더한 합계, 부가세 포함 금액에서 공급가액과 부가세를 거꾸로 나누는 계산을 바로 해요. 매출과 매입을 넣으면 일반과세자·간이과세자가 1월 신고 때 낼 부가세도 계산해요.</description>
+      <category>계산기</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026·2027 퇴직금 계산기 | 평균임금·퇴직소득세 자동 계산</title>
+      <link>https://dohyun.co.kr/severance/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/severance/</guid>
+      <description>입사일, 퇴사일, 월급만 넣으면 법정 퇴직금과 퇴직소득세, 실제 받는 금액을 바로 계산해 드려요. 상여금과 연차수당도 반영돼요.</description>
+      <category>계산기</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>종부세 계산기 (2026) | 종합부동산세 1주택 12억 공제, 고령자·장기보유 공제</title>
+      <link>https://dohyun.co.kr/jongbu/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/jongbu/</guid>
+      <description>종부세 계산기: 주택 공시가격 합계와 주택 수를 넣으면 2026년 종합부동산세와 농어촌특별세를 바로 계산해요. 1세대 1주택 12억 원 공제, 공정시장가액비율 60%, 고령자·장기보유 세액공제(최대 80%), 3주택 이상 중과세율까지 반영해요.</description>
+      <category>계산기</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026·2027 시급 계산기 · 알바 월급·주휴수당 계산기 | 최저시급 10,320원·10,700원</title>
+      <link>https://dohyun.co.kr/hourly/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/hourly/</guid>
+      <description>시급 계산기: 시급, 하루 근무시간, 주 근무일만 넣으면 주휴수당과 주급, 월급을 바로 계산해요. 2026년 최저시급 10,320원과 2027년 10,700원, 3.3%(2027년부터 2.2%) 세금과 4대보험 공제도 반영돼요.</description>
+      <category>계산기</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>취득세 계산기 (2026) | 아파트·주택 취득세율, 생애최초·출산 감면, 다주택 중과</title>
+      <link>https://dohyun.co.kr/acquisition-tax/</link>
+      <guid isPermaLink="true">https://dohyun.co.kr/acquisition-tax/</guid>
+      <description>취득세 계산기: 집값과 주택 수, 조정대상지역 여부, 전용면적을 넣으면 취득세·지방교육세·농어촌특별세를 합친 금액을 바로 계산해요. 6억·9억 구간 세율, 생애최초 감면(200만·300만 원), 출산·양육 가구 감면(500만 원), 2주택·3주택 중과(8%·12%)까지 반영해요.</description>
+      <category>계산기</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>2026년 연말정산 달라지는 점과 환급 늘리는 7가지 방법</title>
       <link>https://dohyun.co.kr/guide/year-end-tax-2026/</link>
@@ -35,7 +107,7 @@
       <title>2026·2027년 실업급여 조건·금액·신청 방법 총정리</title>
       <link>https://dohyun.co.kr/guide/unemployment-benefit-2026/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/guide/unemployment-benefit-2026/</guid>
-      <description>실업급여는 2026년 퇴사자 하루 66,048~68,100원, 2027년 퇴사자는 최소 68,480원이에요. 받을 수 있는 조건 3가지, 받는 기간 표, 신청 순서와 자진 퇴사해도 받을 수 있는 경우까지 정리했어요.</description>
+      <description>실업급여는 2026년 퇴사자 하루 66,048~68,100원, 2027년 퇴사자는 68,480~약 70,568원이에요. 받을 수 있는 조건 3가지, 받는 기간 표, 신청 순서와 자진 퇴사해도 받을 수 있는 경우까지 정리했어요.</description>
       <category>가이드</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -51,7 +123,7 @@
       <title>2026·2027 연봉 실수령액 표: 연봉 2,400만 원부터 1억 5천만 원까지 한눈에</title>
       <link>https://dohyun.co.kr/guide/salary-table-2026/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/guide/salary-table-2026/</guid>
-      <description>2026년과 2027년 4대보험 요율과 소득세 기준으로 연봉별 월 실수령액을 표로 정리했어요. 연봉 3천만 원은 월 약 225만 원, 4천만 원은 약 292만 원, 5천만 원은 약 357만 원이에요.</description>
+      <description>2026년과 2027년 4대보험 요율과 소득세 기준으로 연봉별 월 실수령액을 표로 정리했어요. 2027년 기준으로 연봉 3천만 원은 월 약 225만 원, 4천만 원은 약 291만 원, 5천만 원은 약 355만 원이에요.</description>
       <category>가이드</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -75,15 +147,7 @@
       <title>2026·2027년 4대보험 요율표: 국민연금 9.5% → 10%, 내 월급에서 얼마나 빠질까</title>
       <link>https://dohyun.co.kr/guide/insurance-rates-2026/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/guide/insurance-rates-2026/</guid>
-      <description>2027년 국민연금 10%, 건강보험 7.19%(동결), 장기요양 13.90%. 2026년은 국민연금 9.5%, 장기요양 13.14%, 고용보험 1.8%. 근로자 부담 요율과 월급별 공제액, 국민연금 상한액 변경까지 한 번에 정리했어요.</description>
-      <category>가이드</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2027년 달라지는 것 총정리: 최저임금 10,700원, 국민연금 10%, 4대보험·공휴일·육아 지원</title>
-      <link>https://dohyun.co.kr/guide/changes-2027/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/guide/changes-2027/</guid>
-      <description>2027년 1월부터 바뀌는 것을 생활에 맞춰 정리했어요. 최저임금 10,700원, 국민연금 보험료율 10%, 건강보험료 동결과 장기요양보험료 인상, 월급 300만 원 직장인의 4대보험 변화, 실업급여 하한액, 노동절·제헌절 공휴일과 대체공휴일, 아동수당 확대까지.</description>
+      <description>2027년 국민연금 10%, 건강보험 7.19%(동결), 장기요양 13.90%, 고용보험 2.0%. 2026년은 국민연금 9.5%, 장기요양 13.14%, 고용보험 1.8%. 근로자 부담 요율과 월급별 공제액, 국민연금 상한액 변경까지 한 번에 정리했어요.</description>
       <category>가이드</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -104,14 +168,6 @@
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>생활 가이드 | 4대보험·실업급여·퇴직금·최저임금·연말정산 총정리</title>
-      <link>https://dohyun.co.kr/guide/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/guide/</guid>
-      <description>2026년 4대보험 요율, 실업급여 조건, 퇴직금 계산법, 최저임금, 연말정산까지 꼭 알아야 할 생활 정보를 쉽게 정리했어요.</description>
-      <category>가이드</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>2026 연말정산 계산기 | 환급액 미리 계산 (2027년 1월 정산)</title>
       <link>https://dohyun.co.kr/yearend/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/yearend/</guid>
@@ -123,7 +179,7 @@
       <title>2026·2027 실업급여 계산기 | 하루 지급액·받는 기간·총액 계산</title>
       <link>https://dohyun.co.kr/unemployment/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/unemployment/</guid>
-      <description>월급, 나이, 고용보험 가입기간만 넣으면 실업급여(구직급여) 하루 금액과 받는 기간, 총 받는 돈을 바로 계산해요. 2026년 퇴사자(하루 66,048~68,100원)와 2027년 퇴사자(하한 68,480원) 기준을 모두 반영했어요.</description>
+      <description>월급, 나이, 고용보험 가입기간만 넣으면 실업급여(구직급여) 하루 금액과 받는 기간, 총 받는 돈을 바로 계산해요. 2026년 퇴사자(하루 66,048~68,100원)와 2027년 퇴사자(하루 68,480~약 70,568원) 기준을 모두 반영했어요.</description>
       <category>계산기</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -132,14 +188,6 @@
       <link>https://dohyun.co.kr/time/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/time/</guid>
       <description>시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 시급을 넣으면 일당과 주휴수당을 더한 주급까지 보여 줘요.</description>
-      <category>계산기</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026·2027 퇴직금 계산기 | 평균임금·퇴직소득세 자동 계산</title>
-      <link>https://dohyun.co.kr/severance/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/severance/</guid>
-      <description>입사일, 퇴사일, 월급만 넣으면 법정 퇴직금과 퇴직소득세, 실제 받는 금액을 바로 계산해 드려요. 상여금과 연차수당도 반영돼요.</description>
       <category>계산기</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -212,22 +260,6 @@
       <link>https://dohyun.co.kr/median-income/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/median-income/</guid>
       <description>2027 기준 중위소득 계산기: 가구원 수와 월소득을 넣으면 우리 집이 중위소득 몇 %인지 바로 알려 줘요. 1인 가구 2,736,042원, 4인 가구 6,929,885원. 32%·50%·60%·100%·150%·200% 금액표와 생계·의료·주거·교육급여 기준까지.</description>
-      <category>계산기</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>종부세 계산기 (2026) | 종합부동산세 1주택 12억 공제, 고령자·장기보유 공제</title>
-      <link>https://dohyun.co.kr/jongbu/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/jongbu/</guid>
-      <description>종부세 계산기: 주택 공시가격 합계와 주택 수를 넣으면 2026년 종합부동산세와 농어촌특별세를 바로 계산해요. 1세대 1주택 12억 원 공제, 공정시장가액비율 60%, 고령자·장기보유 세액공제(최대 80%), 3주택 이상 중과세율까지 반영해요.</description>
-      <category>계산기</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026·2027 시급 계산기 · 알바 월급·주휴수당 계산기 | 최저시급 10,320원·10,700원</title>
-      <link>https://dohyun.co.kr/hourly/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/hourly/</guid>
-      <description>시급 계산기: 시급, 하루 근무시간, 주 근무일만 넣으면 주휴수당과 주급, 월급을 바로 계산해요. 2026년 최저시급 10,320원과 2027년 10,700원, 3.3%(2027년부터 2.2%) 세금과 4대보험 공제도 반영돼요.</description>
       <category>계산기</category>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -328,14 +360,6 @@
       <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>취득세 계산기 (2026) | 아파트·주택 취득세율, 생애최초·출산 감면, 다주택 중과</title>
-      <link>https://dohyun.co.kr/acquisition-tax/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/acquisition-tax/</guid>
-      <description>취득세 계산기: 집값과 주택 수, 조정대상지역 여부, 전용면적을 넣으면 취득세·지방교육세·농어촌특별세를 합친 금액을 바로 계산해요. 6억·9억 구간 세율, 생애최초 감면(200만·300만 원), 출산·양육 가구 감면(500만 원), 2주택·3주택 중과(8%·12%)까지 반영해요.</description>
-      <category>계산기</category>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>중도상환수수료 계산기 | 대출 중도상환 수수료·대출 갈아타기 이득 계산 (2026)</title>
       <link>https://dohyun.co.kr/prepayment/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/prepayment/</guid>
@@ -357,14 +381,6 @@
       <guid isPermaLink="true">https://dohyun.co.kr/guide/gpa-calculation-guide/</guid>
       <description>평점 평균 계산 공식과 예시, P/NP·F 학점 처리, 누적 평점 계산, 4.5 만점과 4.3 만점·100점 환산, 졸업까지 목표 학점을 맞추려면 남은 학기에 몇 점이 필요한지까지 정리했어요.</description>
       <category>가이드</category>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>부가세 계산기 | 부가세 10% 포함·별도 금액, 신고 때 낼 세금 (일반·간이과세자)</title>
-      <link>https://dohyun.co.kr/vat/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/vat/</guid>
-      <description>부가세 계산기: 공급가액에 부가세 10%를 더한 합계, 부가세 포함 금액에서 공급가액과 부가세를 거꾸로 나누는 계산을 바로 해요. 매출과 매입을 넣으면 일반과세자·간이과세자가 1월 신고 때 낼 부가세도 계산해요.</description>
-      <category>계산기</category>
       <pubDate>Thu, 05 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -424,14 +440,6 @@
       <pubDate>Thu, 05 Nov 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>부가세 신고 총정리: 1월 25일 확정신고, 일반과세자·간이과세자 계산법과 절세 팁</title>
-      <link>https://dohyun.co.kr/guide/vat-return-guide/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/guide/vat-return-guide/</guid>
-      <description>개인사업자 부가가치세 신고 기한(1월 25일·7월 25일), 일반과세자와 간이과세자 세금 계산법을 예시로 정리했어요. 간이과세 기준 1억 400만 원, 납부 면제 4,800만 원, 카드 매출 1.3% 공제, 매입세액 공제 받는 법까지 알려 드려요.</description>
-      <category>가이드</category>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>2027년 최저임금 10,700원 확정: 월급 223만 6,300원, 주휴수당·알바 월급 계산표</title>
       <link>https://dohyun.co.kr/guide/minimum-wage-2027/</link>
       <guid isPermaLink="true">https://dohyun.co.kr/guide/minimum-wage-2027/</guid>
@@ -454,14 +462,6 @@
       <description>매매 5억 원이면 복비 최대 200만 원, 전세 3억 원이면 90만 원이에요. 2026년 주택 중개보수 상한요율표, 월세 환산 방법, 9억 원 경계에서 복비가 뛰는 이유, 협의·부가세·현금영수증 팁까지 정리했어요.</description>
       <category>가이드</category>
       <pubDate>Sun, 25 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>퇴직금 계산 방법 총정리: 평균임금 구하는 법부터 세금, 받는 날짜까지</title>
-      <link>https://dohyun.co.kr/guide/severance-pay-guide/</link>
-      <guid isPermaLink="true">https://dohyun.co.kr/guide/severance-pay-guide/</guid>
-      <description>퇴직금은 1일 평균임금 × 30일 × 재직일수/365로 계산해요. 평균임금 구하는 법, 상여금·연차수당 넣는 법, 퇴직소득세, 14일 지급 기한과 IRP까지 예시로 정리했어요.</description>
-      <category>가이드</category>
-      <pubDate>Thu, 22 Oct 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>연금저축 vs IRP 차이 총정리: 세액공제 한도, 중도 인출, 고르는 법</title>
