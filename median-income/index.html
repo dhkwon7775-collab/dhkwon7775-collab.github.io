@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261230a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231a">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "중위소득 계산기", "url": "https://dohyun.co.kr/median-income/", "description": "2027 기준 중위소득 계산기: 가구원 수와 월소득을 넣으면 우리 집이 중위소득 몇 %인지 바로 알려 줘요. 1인 가구 2,736,042원, 4인 가구 6,929,885원. 32%·50%·60%·100%·150%·200% 금액표와 생계·의료·주거·교육급여 기준까지.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "중위소득 계산기", "item": "https://dohyun.co.kr/median-income/"}]}</script>
@@ -106,7 +106,7 @@
   <p class="lead">가구원 수와 소득을 넣으면 우리 집이 기준 중위소득 몇 %인지 알려 줘요. 복지·지원금 자격을 어림할 때 쓰세요.</p>
   <p class="verified">보건복지부 2026·2027년 기준 중위소득 · 2027년 1인 2,736,042원, 4인 6,929,885원 (2026년보다 6.70% 인상)</p>
 
-  <script src="/assets/rates.js?v=20261230a"></script>
+  <script src="/assets/rates.js?v=20261231a"></script>
   <section class="card">
     <div class="row2">
       <div class="field"><label for="size">가구원 수</label><select id="size"><option value="1" selected>1인 가구</option><option value="2">2인 가구</option><option value="3">3인 가구</option><option value="4">4인 가구</option><option value="5">5인 가구</option><option value="6">6인 가구</option><option value="7">7인 가구</option><option value="8">8인 가구</option></select></div>
@@ -220,6 +220,7 @@
       <a href="/area/"><span class="ico" aria-hidden="true">📐</span>평수</a>
       <a href="/age/"><span class="ico" aria-hidden="true">🎂</span>만 나이</a>
       <a href="/tti/"><span class="ico" aria-hidden="true">🐑</span>띠·띠별 나이</a>
+      <a href="/lunar/"><span class="ico" aria-hidden="true">🌕</span>음력·양력 변환</a>
       <a href="/dday/"><span class="ico" aria-hidden="true">📅</span>D-day·전역일</a>
       <a href="/count/"><span class="ico" aria-hidden="true">📝</span>글자수 세기</a>
       <a href="/percent/"><span class="ico" aria-hidden="true">📊</span>퍼센트</a>
@@ -288,7 +289,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261230a" defer></script>
-<script src="/assets/next.js?v=20261230a" defer></script>
+<script src="/assets/share.js?v=20261231a" defer></script>
+<script src="/assets/next.js?v=20261231a" defer></script>
 </body>
 </html>

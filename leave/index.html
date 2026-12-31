@@ -22,8 +22,8 @@
 <meta property="og:site_name" content="생활 계산기 모음">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<title>연차 계산기 | 입사일로 연차 개수·연차수당 계산</title>
-<meta name="description" content="입사일만 넣으면 지금 받을 수 있는 연차 개수와 다음 연차 발생일, 근속연수별 연차표를 바로 알려드려요. 남은 연차를 돈으로 받는 연차수당도 계산돼요.">
+<title>연차 계산기 | 입사일·회계연도 기준 연차 개수, 연차수당 계산</title>
+<meta name="description" content="연차 계산기: 입사일만 넣으면 입사일 기준과 회계연도(1월 1일) 기준 연차 개수, 다음 연차 발생일을 바로 알려드려요. 퇴사할 때 정산할 연차 차이와 연차수당도 계산돼요.">
 <meta property="og:title" content="연차 계산기">
 <meta property="og:description" content="입사일만 넣으면 연차 개수와 연차수당을 바로 계산해요.">
 <meta property="og:type" content="website">
@@ -110,6 +110,8 @@
   td { padding: 10px 0; border-top: 1px solid var(--line); }
   td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
   tr.total td { font-weight: 700; }
+  select { width: 100%; font: inherit; font-size: 16px; font-weight: 700; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; background: transparent; color: var(--text); cursor: pointer; }
+  tr.group td, tr.group td:last-child { text-align: left; }
   tr.group td { color: var(--sub); font-size: 13px; padding-top: 18px; border-top: 0; }
   h2 { font-size: 19px; margin: 0 0 12px; }
   .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
@@ -127,11 +129,11 @@
   .others a span { color: var(--sub); font-weight: 400; font-size: 14px; }
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261230a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231a">
 <!-- schema:start -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "연차 계산기", "url": "https://dohyun.co.kr/leave/", "description": "입사일만 넣으면 지금 받을 수 있는 연차 개수와 다음 연차 발생일, 근속연수별 연차표를 바로 알려드려요. 남은 연차를 돈으로 받는 연차수당도 계산돼요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "연차 계산기", "url": "https://dohyun.co.kr/leave/", "description": "연차 계산기: 입사일만 넣으면 입사일 기준과 회계연도(1월 1일) 기준 연차 개수, 다음 연차 발생일을 바로 알려드려요. 퇴사할 때 정산할 연차 차이와 연차수당도 계산돼요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "연차 계산기", "item": "https://dohyun.co.kr/leave/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연차는 어떻게 생기나요?", "acceptedAnswer": {"@type": "Answer", "text": "입사 후 1년 동안은 한 달을 개근할 때마다 1일씩, 최대 11일이 생겨요. 1년을 일하고 출근율이 80% 이상이면 15일이 생기고, 3년차부터는 2년마다 1일씩 늘어서 최대 25일까지 받을 수 있어요."}}, {"@type": "Question", "name": "입사 첫 2년 동안 연차는 모두 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "첫해에 매달 생기는 11일과, 1년이 되는 날 생기는 15일을 합쳐 최대 26일이에요."}}, {"@type": "Question", "name": "회사가 1월 1일 기준(회계연도)으로 연차를 줘요.", "acceptedAnswer": {"@type": "Answer", "text": "회사에 따라 관리 편의상 1월 1일 기준으로 연차를 주기도 해요. 이 경우 연도별 개수는 다를 수 있지만, 퇴사할 때 입사일 기준보다 적게 받았다면 그 차이만큼 정산받을 수 있어요."}}, {"@type": "Question", "name": "연차수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "쓰지 못한 연차 일수 × 1일 통상임금이에요. 1일 통상임금은 월 통상임금 ÷ 209시간 × 8시간으로 계산해요. 다만 회사가 법에 따라 연차 사용을 촉진했다면 수당이 나오지 않을 수 있어요."}}, {"@type": "Question", "name": "1년 계약직은 연차가 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "딱 1년(365일)만 일하고 계약이 끝나면 매달 생기는 11일만 받아요. 1년이 지난 다음 날(366일째)에도 근로관계가 있어야 15일이 생긴다는 대법원 판례(2021년)가 있어요."}}, {"@type": "Question", "name": "5인 미만 회사도 연차가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 상시 근로자가 5명 미만인 사업장은 연차 유급휴가 규정이 적용되지 않아요. 또 주 15시간 미만으로 일하는 단시간 근로자도 연차가 없어요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연차는 어떻게 생기나요?", "acceptedAnswer": {"@type": "Answer", "text": "입사 후 1년 동안은 한 달을 개근할 때마다 1일씩, 최대 11일이 생겨요. 1년을 일하고 출근율이 80% 이상이면 15일이 생기고, 3년차부터는 2년마다 1일씩 늘어서 최대 25일까지 받을 수 있어요."}}, {"@type": "Question", "name": "입사 첫 2년 동안 연차는 모두 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "첫해에 매달 생기는 11일과, 1년이 되는 날 생기는 15일을 합쳐 최대 26일이에요."}}, {"@type": "Question", "name": "회사가 1월 1일 기준(회계연도)으로 연차를 줘요.", "acceptedAnswer": {"@type": "Answer", "text": "기준을 '회계연도 기준'으로 바꿔서 계산해 보세요. 입사 다음 해 1월 1일에는 15일을 전년도에 일한 날만큼 나눠서 받고, 그다음 해 1월 1일부터 15일을 받아요. 퇴사할 때 입사일 기준보다 적게 받았다면 그 차이만큼 정산받을 수 있어요."}}, {"@type": "Question", "name": "연차수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "쓰지 못한 연차 일수 × 1일 통상임금이에요. 1일 통상임금은 월 통상임금 ÷ 209시간 × 8시간으로 계산해요. 다만 회사가 법에 따라 연차 사용을 촉진했다면 수당이 나오지 않을 수 있어요."}}, {"@type": "Question", "name": "1년 계약직은 연차가 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "딱 1년(365일)만 일하고 계약이 끝나면 매달 생기는 11일만 받아요. 1년이 지난 다음 날(366일째)에도 근로관계가 있어야 15일이 생긴다는 대법원 판례(2021년)가 있어요."}}, {"@type": "Question", "name": "5인 미만 회사도 연차가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 상시 근로자가 5명 미만인 사업장은 연차 유급휴가 규정이 적용되지 않아요. 또 주 15시간 미만으로 일하는 단시간 근로자도 연차가 없어요."}}]}</script>
 <!-- schema:end -->
 </head>
 <body>
@@ -160,7 +162,15 @@
         <input id="ref" type="date">
       </div>
     </div>
-    <div class="hint" style="margin:-12px 0 20px">기준일은 기본이 오늘이에요. 근로기준법의 입사일 기준으로 계산해요.</div>
+    <div class="hint" style="margin:6px 0 20px">기준일은 기본이 오늘이에요.</div>
+    <div class="field">
+      <label for="basis">우리 회사가 연차를 주는 기준</label>
+      <select id="basis">
+        <option value="join" selected>입사일 기준 (근로기준법)</option>
+        <option value="fiscal">회계연도 기준 (매년 1월 1일)</option>
+      </select>
+      <div class="hint">1월 1일마다 모두에게 연차를 주는 회사라면 회계연도 기준이에요.</div>
+    </div>
 
     <details class="more">
       <summary>연차수당도 계산하기 (선택)</summary>
@@ -222,7 +232,13 @@
 <h3>입사일 기준과 회계연도(1월 1일) 기준</h3>
 <p>법은 입사일을 기준으로 연차를 세지만, 많은 회사가 관리하기 편하게 매년 1월 1일에 한꺼번에 줘요(회계연도 기준). 이때 입사 첫해에는 남은 기간만큼 비례해서 주고, 퇴사할 때 입사일 기준으로 다시 계산해서 <b>더 적게 받았다면 차이를 정산</b>해야 해요.</p>
 <div class="tbl"><table><thead><tr><th>2026년 7월 1일 입사 (회계연도 기준 회사)</th><th>받는 연차</th></tr></thead><tbody><tr><td>2026년 8월 ~ 2027년 6월 (1년 미만, 매달 개근)</td><td>매달 1일씩, 최대 11일</td></tr><tr><td>2027년 1월 1일 (근속 6개월분 비례)</td><td>15일 × 184/365 ≈ 7.6일</td></tr><tr><td>2028년 1월 1일</td><td>15일</td></tr></tbody></table></div>
-<p>회사마다 비례 방식(반올림, 첫해 월차 처리)이 조금씩 달라요. 취업규칙에서 확인하세요.</p>
+<p>계산식은 <b>15일 × 입사한 해에 일한 날 ÷ 365일</b>(윤년은 366일)이에요. 회사마다 비례 방식(반올림, 첫해 월차 처리)이 조금씩 달라요. 취업규칙에서 확인하세요.</p>
+<h3>퇴사할 때는 두 기준을 비교해요</h3>
+<ul>
+  <li><b>입사일 기준이 더 많으면</b> 모자란 만큼 연차수당으로 받을 수 있어요.</li>
+  <li><b>회계연도 기준이 더 많으면</b> 회사 규정을 봐요. 취업규칙에 '퇴사할 때 입사일 기준으로 다시 계산한다'는 말이 없으면 보통 더 많은 쪽을 그대로 인정해요.</li>
+  <li>'회계연도 기준'을 고르면 두 기준의 합계와 차이를 바로 보여 줘요. 매년 80% 이상 출근했다고 보고 계산해요.</li>
+</ul>
 <h3>2027년 공휴일과 연차 함께 쓰기</h3>
 <p>2027년은 평일 공휴일이 15일이에요. 연차 2일이면 추석에 9일, 연차 4일이면 10월에 10일을 쉴 수 있어요. 공휴일은 연차에서 빠지지 않아요(직원 5명 이상 사업장).</p>
 <p class="src">기준: 근로기준법 제60조(연차 유급휴가)·제61조(사용 촉진), 고용노동부 회계연도 기준 연차 부여 해석</p>
@@ -249,7 +265,7 @@
     </details>
     <details>
       <summary>회사가 1월 1일 기준(회계연도)으로 연차를 줘요.</summary>
-      <p>회사에 따라 관리 편의상 1월 1일 기준으로 연차를 주기도 해요. 이 경우 연도별 개수는 다를 수 있지만, 퇴사할 때 입사일 기준보다 적게 받았다면 그 차이만큼 정산받을 수 있어요.</p>
+      <p>기준을 '회계연도 기준'으로 바꿔서 계산해 보세요. 입사 다음 해 1월 1일에는 15일을 전년도에 일한 날만큼 나눠서 받고, 그다음 해 1월 1일부터 15일을 받아요. 퇴사할 때 입사일 기준보다 적게 받았다면 그 차이만큼 정산받을 수 있어요.</p>
     </details>
     <details>
       <summary>연차수당은 어떻게 계산하나요?</summary>
@@ -291,6 +307,7 @@
       <a href="/area/"><span class="ico" aria-hidden="true">📐</span>평수</a>
       <a href="/age/"><span class="ico" aria-hidden="true">🎂</span>만 나이</a>
       <a href="/tti/"><span class="ico" aria-hidden="true">🐑</span>띠·띠별 나이</a>
+      <a href="/lunar/"><span class="ico" aria-hidden="true">🌕</span>음력·양력 변환</a>
       <a href="/dday/"><span class="ico" aria-hidden="true">📅</span>D-day·전역일</a>
       <a href="/count/"><span class="ico" aria-hidden="true">📝</span>글자수 세기</a>
       <a href="/percent/"><span class="ico" aria-hidden="true">📊</span>퍼센트</a>
@@ -366,6 +383,34 @@ function calc(start, ref) {
   };
 }
 
+// 회계연도(1월 1일) 기준: 입사 다음 해 1월 1일에 15일을 비례해서, 그다음 해부터 15일 (2년마다 +1일)
+const round1 = (n) => Math.round(n * 10) / 10;
+function fiscalGrant(start, year) { // year년 1월 1일에 받는 연차
+  const y0 = start.getUTCFullYear(), k = year - y0;
+  if (k < 1) return 0;
+  const jan1 = start.getUTCMonth() === 0 && start.getUTCDate() === 1;
+  if (jan1) return annualDays(k);
+  if (k === 1) {
+    const next = Date.UTC(y0 + 1, 0, 1);
+    return round1(15 * ((next - start) / DAY) / ((next - Date.UTC(y0, 0, 1)) / DAY));
+  }
+  return annualDays(k - 1);
+}
+function calcFiscal(start, ref) {
+  const j = calc(start, ref), y0 = start.getUTCFullYear(), Y = ref.getUTCFullYear();
+  const monthly = Math.min(11, j.months), grant = fiscalGrant(start, Y);
+  let sumF = monthly, sumJ = monthly;
+  for (let y = y0 + 1; y <= Y; y++) sumF += fiscalGrant(start, y);
+  for (let n = 1; n <= j.years; n++) sumJ += annualDays(n);
+  // 첫해 월차는 입사 1년이 되기 전까지만 써요
+  return {
+    years: j.years, restMonths: j.restMonths, under: j.under, months: j.months, monthly: j.under ? monthly : 0, grant,
+    earned: round1(grant + (j.under ? monthly : 0)), year: Y,
+    next: { date: new Date(Date.UTC(Y + 1, 0, 1)), days: fiscalGrant(start, Y + 1) },
+    sumF: round1(sumF), sumJ, diff: round1(sumJ - sumF),
+  };
+}
+
 function render() {
   const start = toDate($("start").value);
   const ref = toDate($("ref").value);
@@ -379,6 +424,7 @@ function render() {
     return;
   }
 
+  if ($("basis").value === "fiscal") return renderFiscal(start, ref, showNote);
   const r = calc(start, ref);
   const ddayNext = daysBetween(ref, r.next.date);
   const tenure = r.years ? `${r.years}년 ${r.restMonths}개월` : `${r.restMonths}개월`;
@@ -390,16 +436,7 @@ function render() {
     ? "1년 미만 연차는 최대 11일까지 생겨요. 1년이 되는 날 15일이 새로 생겨요."
     : "");
 
-  // 연차수당
-  const wage = parse($("wage").value);
-  const used = Number(String($("used").value).replace(/[^0-9.]/g, "")) || 0;
-  const left = Math.max(0, r.earned - used);
-  const dailyWage = (wage / 209) * 8;
-  const payRows = wage > 0 ? `
-    <tr class="group"><td colspan="2">연차수당 (안 쓴 연차를 돈으로)</td></tr>
-    <tr><td>1일 통상임금</td><td>${won(dailyWage)}</td></tr>
-    <tr><td>남은 연차</td><td>${num(left)}일</td></tr>
-    <tr class="total"><td>예상 연차수당</td><td>${won(left * dailyWage)}</td></tr>` : "";
+  const { used, left, payRows } = payInfo(r.earned);
 
   $("rows").innerHTML = `
     <tr class="group"><td colspan="2">지금 연차</td></tr>
@@ -412,6 +449,43 @@ function render() {
     ${payRows}`;
 
   renderGrid(r.under ? 0 : r.years);
+}
+
+// 연차수당
+function payInfo(earned) {
+  const wage = parse($("wage").value);
+  const used = Number(String($("used").value).replace(/[^0-9.]/g, "")) || 0;
+  const left = Math.max(0, earned - used);
+  const dailyWage = (wage / 209) * 8;
+  return { used, left, payRows: wage > 0 ? `
+    <tr class="group"><td colspan="2">연차수당 (안 쓴 연차를 돈으로)</td></tr>
+    <tr><td>1일 통상임금</td><td>${won(dailyWage)}</td></tr>
+    <tr><td>남은 연차</td><td>${num(left)}일</td></tr>
+    <tr class="total"><td>예상 연차수당</td><td>${won(left * dailyWage)}</td></tr>` : "" };
+}
+
+function renderFiscal(start, ref, showNote) {
+  const r = calcFiscal(start, ref), first = r.year === start.getUTCFullYear();
+  const tenure = r.years ? `${r.years}년 ${r.restMonths}개월` : `${r.restMonths}개월`;
+  const { used, left, payRows } = payInfo(r.earned);
+  $("head").textContent = `${r.year}년에 쓰는 연차 (회계연도 기준)`;
+  $("days").textContent = `${num(r.earned)}일`;
+  $("subLine").textContent = `근속 ${tenure} · 다음 연차까지 D-${daysBetween(ref, r.next.date)}`;
+  const partial = r.grant % 1 || r.next.days % 1;
+  showNote(partial ? "소수점이 있는 연차는 회사에 따라 올려서 하루로 주거나 시간으로 나눠 줘요. 취업규칙을 확인하세요." : "");
+  $("rows").innerHTML = `
+    <tr class="group"><td colspan="2">올해 연차</td></tr>
+    ${first ? "" : `<tr><td>1월 1일에 받은 연차</td><td>${num(r.grant)}일</td></tr>`}
+    ${r.under ? `<tr><td>매달 개근해서 생긴 연차 (1년 미만)</td><td>${r.monthly}일</td></tr>` : ""}
+    <tr><td>쓴 연차 / 남은 연차</td><td>${num(used)}일 / ${num(left)}일</td></tr>
+    <tr class="group"><td colspan="2">다음 1월 1일</td></tr>
+    <tr class="total"><td>${fmt(r.next.date)}</td><td>+${num(r.next.days)}일</td></tr>
+    <tr class="group"><td colspan="2">기준일에 퇴사한다면 (입사 후 생긴 연차 모두)</td></tr>
+    <tr><td>회계연도 기준</td><td>${num(r.sumF)}일</td></tr>
+    <tr><td>입사일 기준</td><td>${num(r.sumJ)}일</td></tr>
+    <tr class="total"><td>${r.diff > 0 ? "더 받아야 할 연차" : r.diff < 0 ? "회계연도 기준이 더 많아요" : "차이"}</td><td>${num(Math.abs(r.diff))}일</td></tr>
+    ${payRows}`;
+  renderGrid(-1);
 }
 
 function renderGrid(current) {
@@ -434,6 +508,7 @@ function renderGrid(current) {
 
 $("start").addEventListener("input", render);
 $("ref").addEventListener("input", render);
+$("basis").addEventListener("change", render);
 $("wage").addEventListener("input", (e) => {
   const n = parse(e.target.value);
   e.target.value = n ? n.toLocaleString("ko-KR") : "";
@@ -446,7 +521,7 @@ $("used").addEventListener("input", (e) => {
 
 render();
 </script>
-<script src="/assets/share.js?v=20261230a" defer></script>
-<script src="/assets/next.js?v=20261230a" defer></script>
+<script src="/assets/share.js?v=20261231a" defer></script>
+<script src="/assets/next.js?v=20261231a" defer></script>
 </body>
 </html>

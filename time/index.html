@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261230a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231a">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "시간 계산기", "url": "https://dohyun.co.kr/time/", "description": "시간 계산기: 출근·퇴근 시각으로 근무시간(휴게시간 빼기, 밤샘 근무 포함), 요일별 근무시간 합계, 분↔시간 변환을 바로 계산해요. 시급을 넣으면 일당과 주휴수당을 더한 주급까지 보여 줘요.", "inLanguage": "ko", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "시간 계산기", "item": "https://dohyun.co.kr/time/"}]}</script>
@@ -106,7 +106,7 @@
   <p class="lead">몇 시부터 몇 시까지 몇 시간인지, 여러 시간을 더하면 모두 몇 시간인지, 그 시간의 급여는 얼마인지 계산해요.</p>
   <p class="verified">자정을 넘는 근무도 계산 · 1시간 = 60분, 소수 시간은 분 ÷ 60</p>
 
-  <script src="/assets/rates.js?v=20261230a"></script>
+  <script src="/assets/rates.js?v=20261231a"></script>
   <div class="tabs" role="tablist" aria-label="계산 종류" style="--n:3">
     <button type="button" role="tab" data-tab="diff" aria-selected="true">시간 차이<br>(근무시간)</button>
     <button type="button" role="tab" data-tab="sum" aria-selected="false">시간<br>더하기</button>
@@ -259,6 +259,7 @@
       <a href="/area/"><span class="ico" aria-hidden="true">📐</span>평수</a>
       <a href="/age/"><span class="ico" aria-hidden="true">🎂</span>만 나이</a>
       <a href="/tti/"><span class="ico" aria-hidden="true">🐑</span>띠·띠별 나이</a>
+      <a href="/lunar/"><span class="ico" aria-hidden="true">🌕</span>음력·양력 변환</a>
       <a href="/dday/"><span class="ico" aria-hidden="true">📅</span>D-day·전역일</a>
       <a href="/count/"><span class="ico" aria-hidden="true">📝</span>글자수 세기</a>
       <a href="/percent/"><span class="ico" aria-hidden="true">📊</span>퍼센트</a>
@@ -390,7 +391,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261230a" defer></script>
-<script src="/assets/next.js?v=20261230a" defer></script>
+<script src="/assets/share.js?v=20261231a" defer></script>
+<script src="/assets/next.js?v=20261231a" defer></script>
 </body>
 </html>

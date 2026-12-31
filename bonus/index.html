@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261230a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231a">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "성과급·상여금 세금 계산기", "url": "https://dohyun.co.kr/bonus/", "description": "성과급 세금 계산기: 연봉과 성과급(상여금)을 넣으면 받는 달에 떼는 소득세·지방소득세·고용보험과 실수령액을 바로 계산해요. 지급대상기간 원천징수 방식, 연말정산 때 더 내거나 돌려받을 돈, 다음 해 4월 건강보험 정산까지 보여 줘요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "성과급·상여금 세금 계산기", "item": "https://dohyun.co.kr/bonus/"}]}</script>
@@ -105,7 +105,7 @@
   <h1>성과급·상여금 세금 계산기</h1>
   <p class="lead">성과급을 받는 달에 얼마가 빠지는지, 1년 전체로 보면 세금이 실제로 얼마나 늘어나는지 계산해요.</p>
   <p class="verified">소득세법 시행령 제194조(상여 원천징수) · 2026·2027년 세율·4대보험 요율(1월 1일부터 새 요율 자동 적용) · 간이세액표는 연봉 계산기와 같은 방식으로 근사</p>
-<script src="/assets/rates.js?v=20261230a"></script>
+<script src="/assets/rates.js?v=20261231a"></script>
   <section class="card">
     <div class="field">
       <label for="salary">연봉 (성과급 빼고)</label>
@@ -237,6 +237,7 @@
       <a href="/area/"><span class="ico" aria-hidden="true">📐</span>평수</a>
       <a href="/age/"><span class="ico" aria-hidden="true">🎂</span>만 나이</a>
       <a href="/tti/"><span class="ico" aria-hidden="true">🐑</span>띠·띠별 나이</a>
+      <a href="/lunar/"><span class="ico" aria-hidden="true">🌕</span>음력·양력 변환</a>
       <a href="/dday/"><span class="ico" aria-hidden="true">📅</span>D-day·전역일</a>
       <a href="/count/"><span class="ico" aria-hidden="true">📝</span>글자수 세기</a>
       <a href="/percent/"><span class="ico" aria-hidden="true">📊</span>퍼센트</a>
@@ -346,7 +347,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261230a" defer></script>
-<script src="/assets/next.js?v=20261230a" defer></script>
+<script src="/assets/share.js?v=20261231a" defer></script>
+<script src="/assets/next.js?v=20261231a" defer></script>
 </body>
 </html>

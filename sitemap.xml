@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dohyun.co.kr/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/salary/</loc>
@@ -26,11 +26,11 @@
   </url>
   <url>
     <loc>https://dohyun.co.kr/age/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/leave/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/dday/</loc>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://dohyun.co.kr/about/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/privacy/</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://dohyun.co.kr/guide/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/guide/insurance-rates-2026/</loc>
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://dohyun.co.kr/tti/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://dohyun.co.kr/guide/changes-2027/</loc>
@@ -399,5 +399,13 @@
   <url>
     <loc>https://dohyun.co.kr/median-income/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://dohyun.co.kr/lunar/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://dohyun.co.kr/guide/age-table-2027/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

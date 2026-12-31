@@ -154,7 +154,12 @@
       ["/acquisition-tax/", "🏢", "취득세", "집 살 때 취득세·교육세·농특세", null],
       ["/dsr/", "📈", "DSR 대출 한도", "연소득으로 빌릴 수 있는 최대 금액", null],
     ],
+    "/lunar/": () => [
+      ["/tti/", "🐑", "띠·띠별 나이", "태어난 해로 띠와 간지", null],
+      ["/dday/", "📅", "D-day·기념일", "100일·1주년과 남은 날", null],
+    ],
     "/tti/": () => [
+      ["/lunar/", "🌕", "음력·양력 변환", "1~2월생 띠, 음력 생일 확인", null],
       ["/age/", "🎂", "만 나이 계산", "생년월일로 정확한 만 나이", null],
       ["/dday/", "📅", "D-day 계산", "설날·생일까지 남은 날", null],
     ],
@@ -205,7 +210,10 @@
         const b = window.toDate(val("birth")), ref = window.toDate(val("ref"));
         if (b && ref && b <= ref) target = window.calc(b, ref).next.toISOString().slice(0, 10);
       } catch (e) {}
-      return [["/dday/", "📅", "다음 생일 D-day", target ? `${target.replace(/-/g, ".")}까지 남은 날` : "기념일·D-day 계산", target ? { target, _tab: "dday" } : null]];
+      return [
+        ["/lunar/", "🌕", "음력 생일", "내 음력 생일이 올해 양력으로 며칠인지", val("birth") >= "1912-02-18" ? { date: val("birth"), _tab: "tolunar" } : null],
+        ["/dday/", "📅", "다음 생일 D-day", target ? `${target.replace(/-/g, ".")}까지 남은 날` : "기념일·D-day 계산", target ? { target, _tab: "dday" } : null],
+      ];
     },
     "/dday/": () => [
       ["/age/", "🎂", "만 나이", "생년월일로 만 나이와 다음 생일", null],
