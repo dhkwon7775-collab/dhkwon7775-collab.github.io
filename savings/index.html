@@ -82,7 +82,7 @@
   footer { text-align: center; font-size: 12px; color: var(--sub); margin-top: 24px; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261231a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "예금·적금 이자 계산기", "url": "https://dohyun.co.kr/savings/", "description": "이자 계산기: 예금·적금 금액과 금리, 기간을 넣으면 세후 이자와 만기 수령액을 계산해요. 단리·월복리, 일반과세 15.4%·비과세까지 비교하고, 적금 금리가 예금으로 치면 몇 %인지도 알려 줘요.", "inLanguage": "ko", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "예금·적금 이자 계산기", "item": "https://dohyun.co.kr/savings/"}]}</script>
@@ -251,6 +251,7 @@
     <nav class="calc-grid" aria-label="다른 계산기">
       <a href="/salary/"><span class="ico" aria-hidden="true">💰</span>연봉 실수령액</a>
       <a href="/raise/"><span class="ico" aria-hidden="true">📈</span>연봉 인상률</a>
+      <a href="/civil-servant/"><span class="ico" aria-hidden="true">🏫</span>공무원 봉급표</a>
       <a href="/hourly/"><span class="ico" aria-hidden="true">⏰</span>알바 월급</a>
       <a href="/overtime/"><span class="ico" aria-hidden="true">🌙</span>야간·연장수당</a>
       <a href="/bonus/"><span class="ico" aria-hidden="true">🎁</span>성과급 세금</a>
@@ -290,7 +291,7 @@
   <footer>계산 결과는 참고용이며, 실제 이자는 상품 약관과 은행의 계산 방식(일할 계산 등)에 따라 조금 다를 수 있어요.<br><a href="/about/" style="color:inherit">사이트 소개</a> · <a href="/privacy/" style="color:inherit">개인정보처리방침</a> · <a href="mailto:kdh7775@kakao.com" style="color:inherit">문의</a></footer>
 </main>
 
-<script src="/assets/rates.js?v=20261231a"></script>
+<script src="/assets/rates.js?v=20261231b"></script>
 <script>
 // ===== 이자소득세율은 /assets/rates.js 한 파일에서 관리해요 =====
 const TX = KR.R.interestTax;
@@ -410,7 +411,7 @@ document.querySelectorAll(".stepper").forEach((s) => {
 });
 render();
 </script>
-<script src="/assets/share.js?v=20261231a" defer></script>
-<script src="/assets/next.js?v=20261231a" defer></script>
+<script src="/assets/share.js?v=20261231b" defer></script>
+<script src="/assets/next.js?v=20261231b" defer></script>
 </body>
 </html>

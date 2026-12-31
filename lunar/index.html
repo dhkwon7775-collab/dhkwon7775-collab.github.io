@@ -85,7 +85,7 @@
   [hidden] { display: none !important; }
   @media (max-width: 400px) { .stat b { font-size: 15px; } .big { font-size: 32px; } .tabs button { font-size: 13px; } }
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261231a">
+<link rel="stylesheet" href="/assets/site.css?v=20261231b">
 <!-- schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "음력 양력 변환 계산기", "url": "https://dohyun.co.kr/lunar/", "description": "음력 양력 변환 계산기: 양력을 음력으로, 음력을 양력으로 바로 바꿔요. 음력 생일과 제사가 앞으로 10년 동안 양력 며칠인지, 첫 제사와 49재 날짜, 윤달과 손 없는 날까지 한국천문연구원 자료로 확인해요.", "inLanguage": "ko", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활 계산기", "item": "https://dohyun.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "음력 양력 변환 계산기", "item": "https://dohyun.co.kr/lunar/"}]}</script>
@@ -226,6 +226,7 @@
     <nav class="calc-grid" aria-label="다른 계산기">
       <a href="/salary/"><span class="ico" aria-hidden="true">💰</span>연봉 실수령액</a>
       <a href="/raise/"><span class="ico" aria-hidden="true">📈</span>연봉 인상률</a>
+      <a href="/civil-servant/"><span class="ico" aria-hidden="true">🏫</span>공무원 봉급표</a>
       <a href="/hourly/"><span class="ico" aria-hidden="true">⏰</span>알바 월급</a>
       <a href="/overtime/"><span class="ico" aria-hidden="true">🌙</span>야간·연장수당</a>
       <a href="/bonus/"><span class="ico" aria-hidden="true">🎁</span>성과급 세금</a>
@@ -394,7 +395,7 @@ window.render = render;
 const h = location.hash.slice(1);
 if (h && document.querySelector(`[data-tab="${h}"]`)) setTab(h); else setTab(tab);
 </script>
-<script src="/assets/share.js?v=20261231a" defer></script>
-<script src="/assets/next.js?v=20261231a" defer></script>
+<script src="/assets/share.js?v=20261231b" defer></script>
+<script src="/assets/next.js?v=20261231b" defer></script>
 </body>
 </html>
